@@ -1,0 +1,319 @@
+INFO:[mqtt-exporter]:Created counter for message number
+INFO:[mqtt-exporter]:Created gauge for temperature
+DEBUG:[mqtt-exporter]: Connecting to Mosquitto container 
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+INFO:[mqtt-exporter]:Serial Port /dev/ACM0 is opened
+INFO:[mqtt-exporter]: Connected with result code: Success
+INFO:[mqtt-exporter]:Created counter for message number
+INFO:[mqtt-exporter]:Created gauge for temperature
+DEBUG:[mqtt-exporter]: Connecting to Mosquitto container 
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+ERROR:[mqtt-exporter]:MQTT client could not connect to Mosquitto

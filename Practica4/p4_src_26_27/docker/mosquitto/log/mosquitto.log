@@ -1,0 +1,79 @@
+1796066853: mosquitto version 2.1.4 starting
+1796066853: Config loaded from /mosquitto/config/mosquitto.conf.
+1796066853: Bridge support available.
+1796066853: Persistence support available.
+1796066853: TLS support available.
+1796066853: TLS-PSK support available.
+1796066853: Websockets support available.
+1796066853: Opening ipv4 listen socket on port 1883.
+1796066853: Opening ipv6 listen socket on port 1883.
+1796066853: mosquitto version 2.1.4 running
+1796066865: New connection from 172.18.0.5:41361 on port 1883.
+1796066865: New client connected from 172.18.0.5:41361 as auto-88311AD6-889F-60CD-625F-18C4E60B4512 (p4, c1, k60).
+1796066865: No will message specified.
+1796066865: Sending CONNACK to auto-88311AD6-889F-60CD-625F-18C4E60B4512 (0, 0)
+1796066866: Received SUBSCRIBE from auto-88311AD6-889F-60CD-625F-18C4E60B4512
+1796066866: 	Temp (QoS 0)
+1796066866: auto-88311AD6-889F-60CD-625F-18C4E60B4512 0 Temp
+1796066866: Sending SUBACK to auto-88311AD6-889F-60CD-625F-18C4E60B4512
+1796066926: Received PINGREQ from auto-88311AD6-889F-60CD-625F-18C4E60B4512
+1796066926: Sending PINGRESP to auto-88311AD6-889F-60CD-625F-18C4E60B4512
+1796066987: Received PINGREQ from auto-88311AD6-889F-60CD-625F-18C4E60B4512
+1796066987: Sending PINGRESP to auto-88311AD6-889F-60CD-625F-18C4E60B4512
+1796066992: New connection from ::1:41950 on port 1883.
+1796066992: New client connected from ::1:41950 as auto-0A3CBC03-77B6-73E0-FA3C-058736629EDF (p4, c1, k60).
+1796066992: No will message specified.
+1796066992: Sending CONNACK to auto-0A3CBC03-77B6-73E0-FA3C-058736629EDF (0, 0)
+1796066992: Received PUBLISH from auto-0A3CBC03-77B6-73E0-FA3C-058736629EDF (d0, q0, r0, m0, 'temp_F', ... (4 bytes))
+1796066992: Received DISCONNECT from auto-0A3CBC03-77B6-73E0-FA3C-058736629EDF
+1796066992: Client auto-0A3CBC03-77B6-73E0-FA3C-058736629EDF [::1:41950] disconnected.
+1796066993: New connection from ::1:41952 on port 1883.
+1796066993: New client connected from ::1:41952 as auto-124972E5-274D-0B6E-9A49-BD6B3762C229 (p4, c1, k60).
+1796066993: No will message specified.
+1796066993: Sending CONNACK to auto-124972E5-274D-0B6E-9A49-BD6B3762C229 (0, 0)
+1796066993: Received PUBLISH from auto-124972E5-274D-0B6E-9A49-BD6B3762C229 (d0, q0, r0, m0, 'temp_c', ... (4 bytes))
+1796066993: Received DISCONNECT from auto-124972E5-274D-0B6E-9A49-BD6B3762C229
+1796066993: Client auto-124972E5-274D-0B6E-9A49-BD6B3762C229 [::1:41952] disconnected.
+1796066993: New connection from ::1:41956 on port 1883.
+1796066993: New client connected from ::1:41956 as auto-9B1E33B0-CA0D-E9A6-AC15-E3AF410DB979 (p4, c1, k60).
+1796066993: No will message specified.
+1796066993: Sending CONNACK to auto-9B1E33B0-CA0D-E9A6-AC15-E3AF410DB979 (0, 0)
+1796066993: Received PUBLISH from auto-9B1E33B0-CA0D-E9A6-AC15-E3AF410DB979 (d0, q0, r0, m0, 'switch', ... (1 bytes))
+1796066993: Received DISCONNECT from auto-9B1E33B0-CA0D-E9A6-AC15-E3AF410DB979
+1796066993: Client auto-9B1E33B0-CA0D-E9A6-AC15-E3AF410DB979 [::1:41956] disconnected.
+1796066993: New connection from ::1:41960 on port 1883.
+1796066993: New client connected from ::1:41960 as auto-062407C8-9974-A192-ED11-DB3C0A845072 (p4, c1, k60).
+1796066993: No will message specified.
+1796066993: Sending CONNACK to auto-062407C8-9974-A192-ED11-DB3C0A845072 (0, 0)
+1796066993: Received PUBLISH from auto-062407C8-9974-A192-ED11-DB3C0A845072 (d0, q0, r0, m0, 'switch', ... (1 bytes))
+1796066993: Received DISCONNECT from auto-062407C8-9974-A192-ED11-DB3C0A845072
+1796066993: Client auto-062407C8-9974-A192-ED11-DB3C0A845072 [::1:41960] disconnected.
+1796067047: Received PINGREQ from auto-88311AD6-889F-60CD-625F-18C4E60B4512
+1796067047: Sending PINGRESP to auto-88311AD6-889F-60CD-625F-18C4E60B4512
+1796067074: Client auto-88311AD6-889F-60CD-625F-18C4E60B4512 [172.18.0.5:41361] disconnected: connection closed by client.
+1796067159: mosquitto version 2.1.4 terminating
+1796067159: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1796145384: mosquitto version 2.1.4 starting
+1796145384: Config loaded from /mosquitto/config/mosquitto.conf.
+1796145384: Bridge support available.
+1796145384: Persistence support available.
+1796145384: TLS support available.
+1796145384: TLS-PSK support available.
+1796145384: Websockets support available.
+1796145384: Opening ipv4 listen socket on port 1883.
+1796145384: Opening ipv6 listen socket on port 1883.
+1796145384: mosquitto version 2.1.4 running
+1796145562: mosquitto version 2.1.4 terminating
+1796145562: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1796145671: mosquitto version 2.1.4 starting
+1796145671: Config loaded from /mosquitto/config/mosquitto.conf.
+1796145671: Bridge support available.
+1796145671: Persistence support available.
+1796145671: TLS support available.
+1796145671: TLS-PSK support available.
+1796145671: Websockets support available.
+1796145671: Opening ipv4 listen socket on port 1883.
+1796145671: Opening ipv6 listen socket on port 1883.
+1796145671: mosquitto version 2.1.4 running
+1796146193: mosquitto version 2.1.4 terminating
+1796146193: Saving in-memory database to /mosquitto/data//mosquitto.db.

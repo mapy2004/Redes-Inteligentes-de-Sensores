@@ -1,0 +1,9 @@
+mosquitto  | 1796146331: Info: running mosquitto as user id: 1000.
+mosquitto  | Warning: File /mosquitto/data//mosquitto.db has world readable permissions. Future versions will refuse to load this file.
+mosquitto  | To fix this, use `chmod 0700 /mosquitto/data//mosquitto.db`.
+mosquitto  | 1796146331: Restored 0 base messages
+mosquitto  | 1796146331: Restored 0 retained messages
+mosquitto  | 1796146331: Restored 0 clients
+mosquitto  | 1796146331: Restored 0 subscriptions
+mosquitto  | 1796146331: Restored 0 client messages
+mosquitto  | 1796146331: Error: Unable to open log file /mosquitto/log/mosquitto.log for writing.
