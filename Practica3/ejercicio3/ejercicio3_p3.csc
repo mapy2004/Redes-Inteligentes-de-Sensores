@@ -202,7 +202,7 @@
       <showLEDs />
       <zoomfactor>500.0</zoomfactor>
     </plugin_config>
-    <bounds x="0" y="465" height="166" width="824" z="3" />
+    <bounds x="0" y="465" height="166" width="824" z="4" />
   </plugin>
   <plugin>
     org.contikios.cooja.plugins.Notes
@@ -210,7 +210,7 @@
       <notes>Enter notes here</notes>
       <decorations>true</decorations>
     </plugin_config>
-    <bounds x="400" y="0" height="160" width="424" z="2" />
+    <bounds x="400" y="0" height="160" width="424" z="1" />
   </plugin>
   <plugin>
     org.contikios.cooja.plugins.RadioLogger
@@ -230,7 +230,7 @@
       <skin>org.contikios.cooja.plugins.skins.UDGMVisualizerSkin</skin>
       <viewport>8.637170426372935 0.0 0.0 8.637170426372935 -355.70394729974464 -99.14324193341884</viewport>
     </plugin_config>
-    <bounds x="1" y="1" height="400" width="400" z="1" />
+    <bounds x="1" y="1" height="400" width="400" z="3" />
   </plugin>
   <plugin>
     org.contikios.cooja.plugins.RadioLogger
@@ -239,6 +239,24 @@
       <formatted_time />
       <analyzers name="6lowpan-pcap" />
     </plugin_config>
-    <bounds x="3" y="2" height="597" width="823" />
+    <bounds x="3" y="2" height="597" width="823" z="-1" minimized="true" />
+  </plugin>
+  <plugin>
+    org.contikios.cooja.plugins.RadioLogger
+    <plugin_config>
+      <split>210</split>
+      <formatted_time />
+      <analyzers name="6lowpan-pcap" />
+    </plugin_config>
+    <bounds x="324" y="132" height="300" width="500" z="2" />
+  </plugin>
+  <plugin>
+    org.contikios.cooja.plugins.LogListener
+    <plugin_config>
+      <filter />
+      <formatted_time />
+      <coloring />
+    </plugin_config>
+    <bounds x="0" y="0" height="616" width="945" />
   </plugin>
 </simconf>
