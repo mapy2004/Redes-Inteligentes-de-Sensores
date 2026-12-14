@@ -1,0 +1,275 @@
+Contiki-NG release/v5.1: MQTT client on the nRF52840 dongle (legacy platform)
+and Cooja synthetic sensor
+================================================================================
+Platform: TARGET=nrf52840 BOARD=dongle (nRF5 SDK, submodule
+arch/cpu/nrf52840/lib/nrf52-sdk). Apply on a clean release/v5.1 tree, from the
+contiki-ng root directory:
+
+    git submodule update --init arch/cpu/nrf52840/lib/nrf52-sdk
+    patch -p1 < contiki-ng-nrf52840-legacy-mqtt.patch
+
+1) examples/mqtt-client/Makefile
+   - Adds the legacy 'nrf52840' platform to PLATFORMS_ONLY (inserted before the
+     final include, so it does not depend on the PLATFORMS_ONLY line).
+   - Links the math library for Cooja motes (sin() in the synthetic sensor).
+2) examples/mqtt-client/project-conf.h
+   - ORG_ID "wsn": the node subscribes to iot-2/cmd/+/fmt/json ("leds" command).
+   - Broker fd00::1 (real network, tun0) or fd01::1 (Cooja, tun1).
+   - SYNTH_TEMP_CONF_NUM_NODES: number of mqtt-client motes in Cooja (N).
+3) examples/mqtt-client/arch/platform/nrf52840/
+   - On-chip temperature: "On-Chip Temp (deg C)".
+4) examples/mqtt-client/arch/platform/cooja/
+   - Synthetic temperature sensor: protothread sampling every second,
+     fields "Node" and "Sim Temp (deg C)".
+   - synthetic_temperature_sensor() is left for the student to implement.
+
+The border router (examples/rpl-border-router) needs no change on the legacy
+platform: its USB driver blocks until each transfer completes.
+
+--- a/examples/mqtt-client/project-conf.h
++++ b/examples/mqtt-client/project-conf.h
+@@ -41,8 +41,22 @@
+ /*
+  * The IPv6 address of the MQTT broker to connect to.
+  * Ignored if MQTT_CLIENT_CONF_WITH_IBM_WATSON is 1
++ *
++ * The broker runs on the host. The real network (nRF52840 dongles) reaches
++ * it through tun0 (fd00::1) and the Cooja network through tun1 (fd01::1).
+  */
++#ifdef CONTIKI_TARGET_COOJA
++#define MQTT_CLIENT_CONF_BROKER_IP_ADDR "fd01::1"
++#else
+ #define MQTT_CLIENT_CONF_BROKER_IP_ADDR "fd00::1"
++#endif
++
++/*
++ * Cooja only: number of motes running mqtt-client (N). The border router
++ * is mote N+1. Used by the synthetic temperature sensor to compute the
++ * phase shift of each mote.
++ */
++#define SYNTH_TEMP_CONF_NUM_NODES 5
+ 
+ /*
+  * The Organisation ID.
+@@ -53,7 +67,12 @@
+  * through MQTT_CLIENT_CONF_AUTH_TOKEN.
+  */
+ #ifndef MQTT_CLIENT_CONF_ORG_ID
+-#define MQTT_CLIENT_CONF_ORG_ID "quickstart"
++/*
++ * Any value other than "quickstart" makes the node subscribe to
++ * iot-2/cmd/+/fmt/json, so that it can receive the "leds" command sent by
++ * the Grafana alert.
++ */
++#define MQTT_CLIENT_CONF_ORG_ID "wsn"
+ #endif
+ 
+ /*
+--- a/examples/mqtt-client/Makefile
++++ b/examples/mqtt-client/Makefile
+@@ -14,2 +14,11 @@
+ 
++# Legacy nRF52840 platform (TARGET=nrf52840 BOARD=dongle)
++PLATFORMS_ONLY += nrf52840
++
++# Cooja motes: link the math library so that the synthetic temperature
++# sensor (arch/platform/cooja/mqtt-client-extensions.c) may use sin()
++ifeq ($(TARGET),cooja)
++  TARGET_LIBFILES += -lm
++endif
++
+ include $(CONTIKI)/Makefile.include
+--- a/examples/mqtt-client/arch/platform/nrf52840/module-macros.h
++++ b/examples/mqtt-client/arch/platform/nrf52840/module-macros.h
+@@ -0,0 +1,10 @@
++/*
++ * nRF52840 (legacy platform) settings for the MQTT client example.
++ */
++#ifndef MODULE_MACROS_H_
++#define MODULE_MACROS_H_
++/*---------------------------------------------------------------------------*/
++/* Enable the platform extensions (on-chip temperature sensor) */
++#define MQTT_CLIENT_CONF_WITH_EXTENSIONS 1
++/*---------------------------------------------------------------------------*/
++#endif /* MODULE_MACROS_H_ */
+--- a/examples/mqtt-client/arch/platform/nrf52840/mqtt-client-extensions.c
++++ b/examples/mqtt-client/arch/platform/nrf52840/mqtt-client-extensions.c
+@@ -0,0 +1,43 @@
++/*
++ * nRF52840 legacy platform (TARGET=nrf52840) extension for the MQTT client
++ * example.
++ *
++ * Adds the on-chip temperature of the nRF52840 to the published JSON:
++ *   "On-Chip Temp (deg C)":28.25
++ *
++ * The platform temperature sensor (arch/platform/nrf52840/common/
++ * temperature-sensor.c) returns the raw TEMP register, in units of
++ * 0.25 deg C.
++ */
++#include "contiki.h"
++#include "lib/sensors.h"
++#include "temperature-sensor.h"
++#include "mqtt-client.h"
++
++#include <stdio.h>
++/*---------------------------------------------------------------------------*/
++static char temp_buf[48];
++/*---------------------------------------------------------------------------*/
++static void
++temp_init(void)
++{
++  SENSORS_ACTIVATE(temperature_sensor);
++}
++/*---------------------------------------------------------------------------*/
++static char *
++temp_value(void)
++{
++  int c100 = temperature_sensor.value(0) * 25;   /* hundredths of a degree */
++  int ent = c100 / 100;
++  int dec = (c100 < 0 ? -c100 : c100) % 100;
++
++  snprintf(temp_buf, sizeof(temp_buf), "\"On-Chip Temp (deg C)\":%s%d.%02d",
++           (c100 < 0 && ent == 0) ? "-" : "", ent, dec);
++  return temp_buf;
++}
++/*---------------------------------------------------------------------------*/
++static const mqtt_client_extension_t nrf52840_temp_ext = {
++  temp_init, temp_value
++};
++/*---------------------------------------------------------------------------*/
++MQTT_CLIENT_EXTENSIONS(&nrf52840_temp_ext);
+--- a/examples/mqtt-client/arch/platform/cooja/module-macros.h
++++ b/examples/mqtt-client/arch/platform/cooja/module-macros.h
+@@ -0,0 +1,10 @@
++/*
++ * Cooja platform settings for the MQTT client example.
++ */
++#ifndef MODULE_MACROS_H_
++#define MODULE_MACROS_H_
++/*---------------------------------------------------------------------------*/
++/* Enable the platform extensions (synthetic temperature sensor) */
++#define MQTT_CLIENT_CONF_WITH_EXTENSIONS 1
++/*---------------------------------------------------------------------------*/
++#endif /* MODULE_MACROS_H_ */
+--- a/examples/mqtt-client/arch/platform/cooja/mqtt-client-extensions.c
++++ b/examples/mqtt-client/arch/platform/cooja/mqtt-client-extensions.c
+@@ -0,0 +1,119 @@
++/*
++ * Cooja platform extension for the MQTT client example.
++ *
++ * Synthetic temperature sensor. A protothread computes a new temperature
++ * every second and the MQTT client publishes the latest value. Two fields
++ * are added to the published JSON:
++ *   "Node":3,"Sim Temp (deg C)":27.43
++ *
++ * A different field name from the real network ("On-Chip Temp (deg C)")
++ * keeps the simulated values apart from the real node and its alarm.
++ *
++ * Only synthetic_temperature_sensor() has to be completed.
++ */
++#include "contiki.h"
++#include "sys/node-id.h"
++#include "lib/random.h"
++#include "mqtt-client.h"
++
++#include <stdio.h>
++#include <stdint.h>
++#include <math.h>
++/*---------------------------------------------------------------------------*/
++/* Number of motes running mqtt-client (N). Set it in project-conf.h */
++#ifdef SYNTH_TEMP_CONF_NUM_NODES
++#define SYNTH_TEMP_NUM_NODES SYNTH_TEMP_CONF_NUM_NODES
++#else
++#define SYNTH_TEMP_NUM_NODES 5
++#endif
++
++/* Temperature profile. Temperatures in hundredths of a degree Celsius */
++#define SYNTH_TEMP_MEAN       2500   /* T_m = 25.00 deg C                  */
++#define SYNTH_TEMP_AMPLITUDE  1000   /* A   = 10.00 deg C                  */
++#define SYNTH_TEMP_PERIOD      900   /* T   = 15 min, in seconds           */
++#define SYNTH_TEMP_NOISE        50   /* noise in [-0.50, +0.50] deg C      */
++
++/* Time between two consecutive samples */
++#define SYNTH_TEMP_SAMPLE_INTERVAL CLOCK_SECOND
++/*---------------------------------------------------------------------------*/
++/* Latest sample, in hundredths of a degree Celsius */
++static int32_t current_temp = SYNTH_TEMP_MEAN;
++static char temp_buf[64];
++/*---------------------------------------------------------------------------*/
++PROCESS(synthetic_temperature_process, "Synthetic temperature sensor");
++/*---------------------------------------------------------------------------*/
++/**
++ * \brief   Synthetic temperature of mote k at time t
++ * \param t Seconds elapsed since the mote booted
++ * \param k Mote identifier in Cooja (node_id), from 1 to N
++ * \param n Number of motes running mqtt-client (N)
++ * \return  Temperature in hundredths of a degree Celsius (2743 = 27.43 C)
++ *
++ * The temperature must follow:
++ *
++ *   T_k(t) = T_m + A * sin(2 * pi * t / T + dPhi_k) + r_k(t)
++ *
++ *   dPhi_k = 2 * pi * (k - 1) / N
++ *   r_k(t) = uniform noise in [-SYNTH_TEMP_NOISE, +SYNTH_TEMP_NOISE]
++ *
++ * using SYNTH_TEMP_MEAN, SYNTH_TEMP_AMPLITUDE and SYNTH_TEMP_PERIOD.
++ *
++ * Hints:
++ * - random_rand() returns a value in [0, RANDOM_RAND_MAX].
++ * - The sine may be computed with sin() from <math.h> (the Makefile links
++ *   the math library for Cooja) or with a precomputed lookup table.
++ */
++static int32_t
++synthetic_temperature_sensor(unsigned long t, uint16_t k, uint16_t n)
++{
++  /* TODO: replace this placeholder with the synthetic temperature profile */
++  (void)t;
++  (void)k;
++  (void)n;
++
++  return SYNTH_TEMP_MEAN;
++}
++/*---------------------------------------------------------------------------*/
++PROCESS_THREAD(synthetic_temperature_process, ev, data)
++{
++  static struct etimer sample_timer;
++
++  PROCESS_BEGIN();
++
++  etimer_set(&sample_timer, SYNTH_TEMP_SAMPLE_INTERVAL);
++
++  while(1) {
++    PROCESS_WAIT_EVENT_UNTIL(etimer_expired(&sample_timer));
++    current_temp = synthetic_temperature_sensor(clock_seconds(), node_id,
++                                                SYNTH_TEMP_NUM_NODES);
++    etimer_reset(&sample_timer);
++  }
++
++  PROCESS_END();
++}
++/*---------------------------------------------------------------------------*/
++static void
++temp_init(void)
++{
++  current_temp = synthetic_temperature_sensor(clock_seconds(), node_id,
++                                              SYNTH_TEMP_NUM_NODES);
++  process_start(&synthetic_temperature_process, NULL);
++}
++/*---------------------------------------------------------------------------*/
++static char *
++temp_value(void)
++{
++  int32_t t = current_temp;
++  int32_t ent = t / 100;
++  int32_t dec = (t < 0 ? -t : t) % 100;
++
++  snprintf(temp_buf, sizeof(temp_buf),
++           "\"Node\":%u,\"Sim Temp (deg C)\":%s%ld.%02ld",
++           (unsigned)node_id, (t < 0 && ent == 0) ? "-" : "",
++           (long)ent, (long)dec);
++  return temp_buf;
++}
++/*---------------------------------------------------------------------------*/
++static const mqtt_client_extension_t synth_temp_ext = { temp_init, temp_value };
++/*---------------------------------------------------------------------------*/
++MQTT_CLIENT_EXTENSIONS(&synth_temp_ext);
