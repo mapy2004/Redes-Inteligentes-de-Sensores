@@ -1,19 +1,6 @@
 #!/usr/bin/env python3
 
-"""MQTT exporter: Contiki-NG mqtt-client (nRF52840 dongle) -> Prometheus.
-
-Se suscribe al topic que publica el ejemplo examples/mqtt-client de
-Contiki-NG (iot-2/evt/status/fmt/json), extrae la temperatura y otros
-campos del JSON y los expone en :9000 para Prometheus.
-
-Payload esperado (ejemplo):
-  {"d":{"Platform":"nrf","Seq #":12,"Uptime (sec)":360,
-        "Def Route":"fe80::...","RSSI (dBm)":-62,
-        "On-Chip Temp (deg C)":24.75}}
-
-Tambien acepta un numero suelto (p. ej. "24.75"), como hacia la
-version anterior con el topic "Temp".
-"""
+"""MQTT exporter: Contiki-NG mqtt-client -> Prometheus."""
 
 import json
 import logging
@@ -49,10 +36,11 @@ logging.basicConfig(level=logging.INFO, handlers=handlers,
 LOG = logging.getLogger("mqtt-exporter")
 
 # ---------------------------------------------------------------------------
-# Metricas Prometheus (se mantienen los nombres antiguos: number_msgs, temp)
+# Metricas Prometheus
 # ---------------------------------------------------------------------------
 prom_msg_counter = Counter("number_msgs", "Number of received messages")
 prom_temp_gauge = Gauge("temp", "Temperature [Celsius Degrees]")
+prom_temp_sim_gauge = Gauge("temp_sim", "Simulated Temperature [Celsius Degrees]", ["node"])
 prom_rssi_gauge = Gauge("rssi_dbm", "RSSI of the default route [dBm]")
 prom_uptime_gauge = Gauge("node_uptime_seconds", "Node uptime [s]")
 prom_seq_gauge = Gauge("node_seq_number", "Last MQTT sequence number")
@@ -119,9 +107,17 @@ def on_message(client, userdata, msg):
 
     if TEMP_KEY in fields:
         set_if_present(prom_temp_gauge, fields, TEMP_KEY)
+    elif "Sim Temp (deg C)" in fields:
+        node_val = str(fields.get("Node", "unknown"))
+        try:
+            sim_temp = float(fields["Sim Temp (deg C)"])
+            prom_temp_sim_gauge.labels(node=node_val).set(sim_temp)
+        except (TypeError, ValueError):
+            LOG.warning("Campo 'Sim Temp (deg C)' no numerico: %r",
+                        fields.get("Sim Temp (deg C)"))
     else:
-        LOG.warning("El mensaje no trae '%s' (claves: %s)",
-                    TEMP_KEY, list(fields.keys()))
+        LOG.warning("El mensaje no trae temperatura (claves: %s)",
+                    list(fields.keys()))
 
     set_if_present(prom_rssi_gauge, fields, "RSSI (dBm)")
     set_if_present(prom_uptime_gauge, fields, "Uptime (sec)")
