@@ -1,0 +1,1174 @@
+00:00.190	ID:1	[INFO: Main      ] Starting Contiki-NG-release/v5.1-dirty
+00:00.190	ID:1	[INFO: Main      ] - Routing: RPL Lite
+00:00.190	ID:1	[INFO: Main      ] - Net: sicslowpan
+00:00.190	ID:1	[INFO: Main      ] - MAC: CSMA
+00:00.190	ID:1	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.190	ID:1	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.190	ID:1	[INFO: Main      ] Node ID: 1
+00:00.190	ID:1	[INFO: Main      ] Link-layer address: 0001.0001.0001.0001
+00:00.190	ID:1	[INFO: Main      ] Tentative link-local IPv6 address: fe80::201:1:1:1
+00:00.190	ID:1	MQTT Client Process
+00:00.190	ID:1	[DBG : mqtt-client] Init MQTT version 3
+00:00.202	ID:4	[INFO: Main      ] Starting Contiki-NG-release/v5.1-dirty
+00:00.202	ID:4	[INFO: Main      ] - Routing: RPL Lite
+00:00.202	ID:4	[INFO: Main      ] - Net: sicslowpan
+00:00.202	ID:4	[INFO: Main      ] - MAC: CSMA
+00:00.202	ID:4	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.202	ID:4	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.202	ID:4	[INFO: Main      ] Node ID: 4
+00:00.202	ID:4	[INFO: Main      ] Link-layer address: 0004.0004.0004.0004
+00:00.202	ID:4	[INFO: Main      ] Tentative link-local IPv6 address: fe80::204:4:4:4
+00:00.202	ID:4	MQTT Client Process
+00:00.202	ID:4	[DBG : mqtt-client] Init MQTT version 3
+00:00.419	ID:5	[INFO: Main      ] Starting Contiki-NG-release/v5.1-dirty
+00:00.419	ID:5	[INFO: Main      ] - Routing: RPL Lite
+00:00.419	ID:5	[INFO: Main      ] - Net: sicslowpan
+00:00.419	ID:5	[INFO: Main      ] - MAC: CSMA
+00:00.419	ID:5	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.419	ID:5	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.419	ID:5	[INFO: Main      ] Node ID: 5
+00:00.419	ID:5	[INFO: Main      ] Link-layer address: 0005.0005.0005.0005
+00:00.419	ID:5	[INFO: Main      ] Tentative link-local IPv6 address: fe80::205:5:5:5
+00:00.419	ID:5	MQTT Client Process
+00:00.419	ID:5	[DBG : mqtt-client] Init MQTT version 3
+00:00.495	ID:2	[INFO: Main      ] Starting Contiki-NG-release/v5.1-dirty
+00:00.495	ID:2	[INFO: Main      ] - Routing: RPL Lite
+00:00.495	ID:2	[INFO: Main      ] - Net: sicslowpan
+00:00.495	ID:2	[INFO: Main      ] - MAC: CSMA
+00:00.495	ID:2	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.495	ID:2	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.495	ID:2	[INFO: Main      ] Node ID: 2
+00:00.495	ID:2	[INFO: Main      ] Link-layer address: 0002.0002.0002.0002
+00:00.495	ID:2	[INFO: Main      ] Tentative link-local IPv6 address: fe80::202:2:2:2
+00:00.495	ID:2	MQTT Client Process
+00:00.495	ID:2	[DBG : mqtt-client] Init MQTT version 3
+00:00.509	ID:3	[INFO: Main      ] Starting Contiki-NG-release/v5.1-dirty
+00:00.509	ID:3	[INFO: Main      ] - Routing: RPL Lite
+00:00.509	ID:3	[INFO: Main      ] - Net: sicslowpan
+00:00.509	ID:3	[INFO: Main      ] - MAC: CSMA
+00:00.509	ID:3	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.509	ID:3	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.509	ID:3	[INFO: Main      ] Node ID: 3
+00:00.509	ID:3	[INFO: Main      ] Link-layer address: 0003.0003.0003.0003
+00:00.509	ID:3	[INFO: Main      ] Tentative link-local IPv6 address: fe80::203:3:3:3
+00:00.509	ID:3	MQTT Client Process
+00:00.509	ID:3	[DBG : mqtt-client] Init MQTT version 3
+00:00.868	ID:6	[INFO: Main      ] Starting Contiki-NG-release/v5.1-dirty
+00:00.868	ID:6	[INFO: Main      ] - Routing: RPL Lite
+00:00.868	ID:6	[INFO: Main      ] - Net: sicslowpan
+00:00.868	ID:6	[INFO: Main      ] - MAC: CSMA
+00:00.868	ID:6	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.868	ID:6	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.868	ID:6	[INFO: Main      ] Node ID: 6
+00:00.868	ID:6	[INFO: Main      ] Link-layer address: 0006.0006.0006.0006
+00:00.868	ID:6	[INFO: Main      ] Tentative link-local IPv6 address: fe80::206:6:6:6
+00:00.868	ID:6	[INFO: RPL BR    ] Contiki-NG Border Router started
+00:00.868	ID:6	[INFO: BR        ] RPL-Border router started
+00:01.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:02.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:03.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:04.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:05.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:06.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:07.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:08.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:09.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:10.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:11.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:12.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:13.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:14.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:15.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:16.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:17.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:18.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:19.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:20.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:21.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:22.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:23.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:24.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:25.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:26.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:27.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:28.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:29.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:30.190	ID:1	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+00:30.202	ID:4	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+00:30.419	ID:5	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+00:30.495	ID:2	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+00:30.509	ID:3	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+00:30.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:31.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:32.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:33.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:34.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:35.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:36.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:37.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:38.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:39.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:40.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:41.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:42.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:43.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:44.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:45.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:46.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:47.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:48.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:49.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:50.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:51.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:52.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:53.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:54.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:55.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:56.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:57.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:58.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:59.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:00.190	ID:1	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+01:00.202	ID:4	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+01:00.419	ID:5	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+01:00.495	ID:2	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+01:00.509	ID:3	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+01:00.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:01.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:02.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:03.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:04.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:05.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:06.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:07.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:08.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:09.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:10.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:11.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:12.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:13.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:14.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:15.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:16.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:17.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:18.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:19.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:20.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:21.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:22.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:23.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:24.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:25.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:26.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:27.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:28.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:29.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:30.190	ID:1	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+01:30.202	ID:4	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+01:30.419	ID:5	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+01:30.495	ID:2	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+01:30.509	ID:3	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+01:30.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:31.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:32.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:33.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:34.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:35.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:36.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:37.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:38.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:39.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:40.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:41.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:42.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:43.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:44.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:45.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:46.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:47.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:48.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:49.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:50.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:51.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:52.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:53.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:54.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:55.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:56.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:57.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:58.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+01:59.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:00.190	ID:1	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+02:00.202	ID:4	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+02:00.419	ID:5	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+02:00.495	ID:2	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+02:00.509	ID:3	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+02:00.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:01.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:02.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:03.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:04.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:05.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:06.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:07.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:08.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:09.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:10.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:11.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:12.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:13.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:14.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:15.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:16.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:17.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:18.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:19.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:20.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:21.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:22.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:23.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:24.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:25.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:26.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:27.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:28.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:29.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:30.190	ID:1	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+02:30.202	ID:4	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+02:30.419	ID:5	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+02:30.495	ID:2	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+02:30.509	ID:3	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+02:30.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:31.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:32.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:33.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:34.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:35.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:36.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:37.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:38.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:39.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:40.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:41.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:42.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:43.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:44.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:45.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:46.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:47.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:48.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:49.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:50.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:51.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:52.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:53.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:54.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:55.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:56.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:57.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:58.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+02:59.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:00.190	ID:1	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+03:00.202	ID:4	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+03:00.419	ID:5	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+03:00.495	ID:2	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+03:00.509	ID:3	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+03:00.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:01.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:02.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:03.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:04.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:05.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:06.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:07.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:08.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:09.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:10.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:11.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:12.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:13.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:14.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:15.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:16.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:17.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:18.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:19.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:20.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:21.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:22.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:23.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:24.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:25.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:26.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:27.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:28.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:29.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:30.190	ID:1	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+03:30.202	ID:4	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+03:30.419	ID:5	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+03:30.495	ID:2	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+03:30.509	ID:3	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+03:30.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:31.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:32.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:33.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:34.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:35.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:36.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:37.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:38.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:39.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:40.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:41.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:42.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:43.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:44.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:45.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:46.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:47.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:48.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:49.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:50.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:51.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:52.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:53.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:54.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:55.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:56.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:57.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:58.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+03:59.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:00.190	ID:1	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+04:00.202	ID:4	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+04:00.419	ID:5	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+04:00.495	ID:2	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+04:00.509	ID:3	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+04:00.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:01.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:02.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:03.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:04.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:05.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:06.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:07.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:08.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:09.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:10.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:11.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:12.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:13.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:14.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:15.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:16.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:17.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:18.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:19.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:20.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:21.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:22.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:23.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:24.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:25.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:26.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:27.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:28.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:29.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:30.190	ID:1	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+04:30.202	ID:4	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+04:30.419	ID:5	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+04:30.495	ID:2	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+04:30.509	ID:3	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+04:30.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:31.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:32.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:33.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:34.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:35.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:36.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:37.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:38.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:39.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:40.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:41.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:42.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:43.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:44.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:45.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:46.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:47.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:48.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:49.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:50.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:51.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:52.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:53.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:54.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:55.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:56.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:57.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:58.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+04:59.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:00.190	ID:1	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+05:00.202	ID:4	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+05:00.419	ID:5	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+05:00.495	ID:2	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+05:00.509	ID:3	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+05:00.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:01.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:02.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:03.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:04.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:05.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:06.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:07.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:08.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:09.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:10.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:11.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:12.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:13.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:14.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:15.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:16.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:17.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:18.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:19.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:20.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:21.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:22.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:23.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:24.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:25.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:26.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:27.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:28.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:29.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:30.190	ID:1	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+05:30.202	ID:4	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+05:30.419	ID:5	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+05:30.495	ID:2	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+05:30.509	ID:3	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+05:30.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:31.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:32.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:33.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:34.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:35.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:36.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:37.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:38.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:39.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:40.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:41.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:42.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:43.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:44.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:45.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:46.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:47.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:48.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:49.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:50.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:51.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:52.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:53.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:54.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:55.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:56.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:57.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:58.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+05:59.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:00.190	ID:1	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+06:00.202	ID:4	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+06:00.419	ID:5	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+06:00.495	ID:2	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+06:00.509	ID:3	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+06:00.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:01.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:02.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:03.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:04.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:05.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:06.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:07.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:08.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:09.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:10.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:11.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:12.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:13.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:14.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:15.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:16.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:17.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:18.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:19.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:20.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:21.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:22.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:23.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:24.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:25.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:26.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:27.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:28.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:29.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:30.190	ID:1	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+06:30.202	ID:4	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+06:30.419	ID:5	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+06:30.495	ID:2	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+06:30.509	ID:3	[WARN: mqtt-client] ping_parent() is called while we don't have connectivity
+06:30.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:31.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:32.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:33.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:34.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:35.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:36.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:37.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:38.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:39.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:40.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:41.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:42.868	ID:6	?P[INFO: BR        ] Waiting for prefix
+06:42.868	ID:6	[INFO: BR        ] Server IPv6 addresses:
+06:42.868	ID:6	[INFO: BR        ]   fd00::206:6:6:6
+06:42.868	ID:6	[INFO: BR        ]   fe80::206:6:6:6
+06:50.669	ID:5	[DBG : mqtt-client] Registered. Connect attempt 1
+06:50.920	ID:5	[DBG : mqtt-client] Connecting (1)
+06:51.420	ID:5	[DBG : mqtt-client] Connecting (1)
+06:51.920	ID:5	[DBG : mqtt-client] Connecting (1)
+06:52.202	ID:4	[DBG : mqtt-client] Registered. Connect attempt 1
+06:52.420	ID:5	[DBG : mqtt-client] Connecting (1)
+06:52.453	ID:4	[DBG : mqtt-client] Connecting (1)
+06:52.920	ID:5	[DBG : mqtt-client] Connecting (1)
+06:52.953	ID:4	[DBG : mqtt-client] Connecting (1)
+06:53.420	ID:5	[DBG : mqtt-client] Connecting (1)
+06:53.453	ID:4	[DBG : mqtt-client] Connecting (1)
+06:53.920	ID:5	[DBG : mqtt-client] Connecting (1)
+06:53.953	ID:4	[DBG : mqtt-client] Connecting (1)
+06:54.420	ID:5	[DBG : mqtt-client] Connecting (1)
+06:54.453	ID:4	[DBG : mqtt-client] Connecting (1)
+06:54.495	ID:2	[DBG : mqtt-client] Registered. Connect attempt 1
+06:54.746	ID:2	[DBG : mqtt-client] Connecting (1)
+06:54.920	ID:5	[DBG : mqtt-client] Connecting (1)
+06:54.953	ID:4	[DBG : mqtt-client] Connecting (1)
+06:55.246	ID:2	[DBG : mqtt-client] Connecting (1)
+06:55.420	ID:5	[DBG : mqtt-client] Connecting (1)
+06:55.453	ID:4	[DBG : mqtt-client] Connecting (1)
+06:55.746	ID:2	[DBG : mqtt-client] Connecting (1)
+06:55.759	ID:3	[DBG : mqtt-client] Registered. Connect attempt 1
+06:55.920	ID:5	[DBG : mqtt-client] Connecting (1)
+06:55.953	ID:4	[DBG : mqtt-client] Connecting (1)
+06:56.010	ID:3	[DBG : mqtt-client] Connecting (1)
+06:56.246	ID:2	[DBG : mqtt-client] Connecting (1)
+06:56.420	ID:5	[DBG : mqtt-client] Connecting (1)
+06:56.453	ID:4	[DBG : mqtt-client] Connecting (1)
+06:56.510	ID:3	[DBG : mqtt-client] Connecting (1)
+06:56.746	ID:2	[DBG : mqtt-client] Connecting (1)
+06:56.920	ID:5	[DBG : mqtt-client] Connecting (1)
+06:56.953	ID:4	[DBG : mqtt-client] Connecting (1)
+06:57.010	ID:3	[DBG : mqtt-client] Connecting (1)
+06:57.246	ID:2	[DBG : mqtt-client] Connecting (1)
+06:57.420	ID:5	[DBG : mqtt-client] Connecting (1)
+06:57.441	ID:1	[DBG : mqtt-client] Registered. Connect attempt 1
+06:57.453	ID:4	[DBG : mqtt-client] Connecting (1)
+06:57.510	ID:3	[DBG : mqtt-client] Connecting (1)
+06:57.692	ID:1	[DBG : mqtt-client] Connecting (1)
+06:57.746	ID:2	[DBG : mqtt-client] Connecting (1)
+06:57.920	ID:5	[DBG : mqtt-client] Connecting (1)
+06:57.953	ID:4	[DBG : mqtt-client] Connecting (1)
+06:58.010	ID:3	[DBG : mqtt-client] Connecting (1)
+06:58.192	ID:1	[DBG : mqtt-client] Connecting (1)
+06:58.246	ID:2	[DBG : mqtt-client] Connecting (1)
+06:58.420	ID:5	[DBG : mqtt-client] Connecting (1)
+06:58.453	ID:4	[DBG : mqtt-client] Connecting (1)
+06:58.510	ID:3	[DBG : mqtt-client] Connecting (1)
+06:58.692	ID:1	[DBG : mqtt-client] Connecting (1)
+06:58.746	ID:2	[DBG : mqtt-client] Connecting (1)
+06:58.920	ID:5	[DBG : mqtt-client] Connecting (1)
+06:58.953	ID:4	[DBG : mqtt-client] Connecting (1)
+06:59.010	ID:3	[DBG : mqtt-client] Connecting (1)
+06:59.192	ID:1	[DBG : mqtt-client] Connecting (1)
+06:59.246	ID:2	[DBG : mqtt-client] Connecting (1)
+06:59.420	ID:5	[DBG : mqtt-client] Connecting (1)
+06:59.453	ID:4	[DBG : mqtt-client] Connecting (1)
+06:59.510	ID:3	[DBG : mqtt-client] Connecting (1)
+06:59.692	ID:1	[DBG : mqtt-client] Connecting (1)
+06:59.746	ID:2	[DBG : mqtt-client] Connecting (1)
+06:59.920	ID:5	[DBG : mqtt-client] Connecting (1)
+06:59.953	ID:4	[DBG : mqtt-client] Connecting (1)
+07:00.010	ID:3	[DBG : mqtt-client] Connecting (1)
+07:00.192	ID:1	[DBG : mqtt-client] Connecting (1)
+07:00.246	ID:2	[DBG : mqtt-client] Connecting (1)
+07:00.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:00.453	ID:4	[DBG : mqtt-client] Connecting (1)
+07:00.511	ID:3	[DBG : mqtt-client] Connecting (1)
+07:00.692	ID:1	[DBG : mqtt-client] Connecting (1)
+07:00.746	ID:2	[DBG : mqtt-client] Connecting (1)
+07:00.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:00.953	ID:4	[DBG : mqtt-client] Connecting (1)
+07:01.011	ID:3	[DBG : mqtt-client] Connecting (1)
+07:01.192	ID:1	[DBG : mqtt-client] Connecting (1)
+07:01.246	ID:2	[DBG : mqtt-client] Connecting (1)
+07:01.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:01.453	ID:4	[DBG : mqtt-client] Connecting (1)
+07:01.511	ID:3	[DBG : mqtt-client] Connecting (1)
+07:01.692	ID:1	[DBG : mqtt-client] Connecting (1)
+07:01.746	ID:2	[DBG : mqtt-client] Connecting (1)
+07:01.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:01.953	ID:4	[DBG : mqtt-client] Connecting (1)
+07:02.011	ID:3	[DBG : mqtt-client] Connecting (1)
+07:02.192	ID:1	[DBG : mqtt-client] Connecting (1)
+07:02.246	ID:2	[DBG : mqtt-client] Connecting (1)
+07:02.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:02.453	ID:4	[DBG : mqtt-client] Connecting (1)
+07:02.511	ID:3	[DBG : mqtt-client] Connecting (1)
+07:02.692	ID:1	[DBG : mqtt-client] Connecting (1)
+07:02.746	ID:2	[DBG : mqtt-client] Connecting (1)
+07:02.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:02.953	ID:4	[DBG : mqtt-client] Connecting (1)
+07:03.011	ID:3	[DBG : mqtt-client] Connecting (1)
+07:03.192	ID:1	[DBG : mqtt-client] Connecting (1)
+07:03.246	ID:2	[DBG : mqtt-client] Connecting (1)
+07:03.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:03.453	ID:4	[DBG : mqtt-client] Connecting (1)
+07:03.511	ID:3	[DBG : mqtt-client] Connecting (1)
+07:03.692	ID:1	[DBG : mqtt-client] Connecting (1)
+07:03.746	ID:2	[DBG : mqtt-client] Connecting (1)
+07:03.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:03.953	ID:4	[DBG : mqtt-client] Connecting (1)
+07:04.011	ID:3	[DBG : mqtt-client] Connecting (1)
+07:04.192	ID:1	[DBG : mqtt-client] Connecting (1)
+07:04.246	ID:2	[DBG : mqtt-client] Connecting (1)
+07:04.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:04.453	ID:4	[DBG : mqtt-client] Connecting (1)
+07:04.511	ID:3	[DBG : mqtt-client] Connecting (1)
+07:04.692	ID:1	[DBG : mqtt-client] Connecting (1)
+07:04.746	ID:2	[DBG : mqtt-client] Connecting (1)
+07:04.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:04.953	ID:4	[DBG : mqtt-client] Connecting (1)
+07:05.011	ID:3	[DBG : mqtt-client] Connecting (1)
+07:05.192	ID:1	[DBG : mqtt-client] Connecting (1)
+07:05.246	ID:2	[DBG : mqtt-client] Connecting (1)
+07:05.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:05.453	ID:4	[DBG : mqtt-client] Connecting (1)
+07:05.511	ID:3	[DBG : mqtt-client] Connecting (1)
+07:05.692	ID:1	[DBG : mqtt-client] Connecting (1)
+07:05.746	ID:2	[DBG : mqtt-client] Connecting (1)
+07:05.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:05.953	ID:4	[DBG : mqtt-client] Connecting (1)
+07:06.011	ID:3	[DBG : mqtt-client] Connecting (1)
+07:06.192	ID:1	[DBG : mqtt-client] Connecting (1)
+07:06.246	ID:2	[DBG : mqtt-client] Connecting (1)
+07:06.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:06.453	ID:4	[DBG : mqtt-client] Connecting (1)
+07:06.511	ID:3	[DBG : mqtt-client] Connecting (1)
+07:06.692	ID:1	[DBG : mqtt-client] Connecting (1)
+07:06.746	ID:2	[DBG : mqtt-client] Connecting (1)
+07:06.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:06.953	ID:4	[DBG : mqtt-client] Connecting (1)
+07:07.011	ID:3	[DBG : mqtt-client] Connecting (1)
+07:07.192	ID:1	[DBG : mqtt-client] Connecting (1)
+07:07.246	ID:2	[DBG : mqtt-client] Connecting (1)
+07:07.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:07.453	ID:4	[DBG : mqtt-client] Connecting (1)
+07:07.511	ID:3	[DBG : mqtt-client] Connecting (1)
+07:07.692	ID:1	[DBG : mqtt-client] Connecting (1)
+07:07.746	ID:2	[DBG : mqtt-client] Connecting (1)
+07:07.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:07.953	ID:4	[DBG : mqtt-client] Connecting (1)
+07:08.011	ID:3	[DBG : mqtt-client] Connecting (1)
+07:08.192	ID:1	[DBG : mqtt-client] Connecting (1)
+07:08.246	ID:2	[DBG : mqtt-client] Connecting (1)
+07:08.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:08.453	ID:4	[DBG : mqtt-client] Connecting (1)
+07:08.511	ID:3	[DBG : mqtt-client] Connecting (1)
+07:08.692	ID:1	[DBG : mqtt-client] Connecting (1)
+07:08.746	ID:2	[DBG : mqtt-client] Connecting (1)
+07:08.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:08.953	ID:4	[DBG : mqtt-client] Connecting (1)
+07:09.011	ID:3	[DBG : mqtt-client] Connecting (1)
+07:09.192	ID:1	[DBG : mqtt-client] Connecting (1)
+07:09.246	ID:2	[DBG : mqtt-client] Connecting (1)
+07:09.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:09.421	ID:4	[DBG : mqtt-client] Application has a MQTT connection
+07:09.453	ID:4	[DBG : mqtt-client] Subscribing!
+07:09.511	ID:3	[DBG : mqtt-client] Connecting (1)
+07:09.692	ID:1	[DBG : mqtt-client] Connecting (1)
+07:09.746	ID:2	[DBG : mqtt-client] Connecting (1)
+07:09.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:10.011	ID:3	[DBG : mqtt-client] Connecting (1)
+07:10.058	ID:4	[DBG : mqtt-client] Application is subscribed to topic successfully
+07:10.192	ID:1	[DBG : mqtt-client] Connecting (1)
+07:10.246	ID:2	[DBG : mqtt-client] Connecting (1)
+07:10.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:10.511	ID:3	[DBG : mqtt-client] Connecting (1)
+07:10.692	ID:1	[DBG : mqtt-client] Connecting (1)
+07:10.746	ID:2	[DBG : mqtt-client] Connecting (1)
+07:10.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:11.011	ID:3	[DBG : mqtt-client] Connecting (1)
+07:11.082	ID:2	[DBG : mqtt-client] Application has a MQTT connection
+07:11.192	ID:1	[DBG : mqtt-client] Connecting (1)
+07:11.246	ID:2	[DBG : mqtt-client] Subscribing!
+07:11.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:11.511	ID:3	[DBG : mqtt-client] Connecting (1)
+07:11.692	ID:1	[DBG : mqtt-client] Connecting (1)
+07:11.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:12.011	ID:3	[DBG : mqtt-client] Connecting (1)
+07:12.192	ID:1	[DBG : mqtt-client] Connecting (1)
+07:12.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:12.511	ID:3	[DBG : mqtt-client] Connecting (1)
+07:12.692	ID:1	[DBG : mqtt-client] Connecting (1)
+07:12.819	ID:3	[DBG : mqtt-client] Application has a MQTT connection
+07:12.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:13.011	ID:3	[DBG : mqtt-client] Subscribing!
+07:13.192	ID:1	[DBG : mqtt-client] Connecting (1)
+07:13.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:13.540	ID:3	[DBG : mqtt-client] Application is subscribed to topic successfully
+07:13.692	ID:1	[DBG : mqtt-client] Connecting (1)
+07:13.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:14.192	ID:1	[DBG : mqtt-client] Connecting (1)
+07:14.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:14.692	ID:1	[DBG : mqtt-client] Connecting (1)
+07:14.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:15.192	ID:1	[DBG : mqtt-client] Connecting (1)
+07:15.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:15.692	ID:1	[DBG : mqtt-client] Connecting (1)
+07:15.729	ID:1	[DBG : mqtt-client] Application has a MQTT connection
+07:15.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:16.192	ID:1	[DBG : mqtt-client] Subscribing!
+07:16.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:16.623	ID:1	[DBG : mqtt-client] Application is subscribed to topic successfully
+07:16.672	ID:2	[DBG : mqtt-client] Application is subscribed to topic successfully
+07:16.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:17.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:17.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:18.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:18.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:19.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:19.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:20.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:20.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:21.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:21.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:22.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:22.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:23.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:23.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:24.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:24.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:25.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:25.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:26.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:26.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:27.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:27.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:28.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:28.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:29.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:29.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:30.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:30.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:31.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:31.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:32.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:32.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:33.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:33.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:34.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:34.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:35.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:35.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:36.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:36.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:37.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:37.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:38.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:38.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:39.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:39.453	ID:4	[DBG : mqtt-client] Publishing
+07:39.453	ID:4	[DBG : mqtt-client] Publish!
+07:39.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:40.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:40.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:41.246	ID:2	[DBG : mqtt-client] Publishing
+07:41.246	ID:2	[DBG : mqtt-client] Publish!
+07:41.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:41.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:42.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:42.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:43.011	ID:3	[DBG : mqtt-client] Publishing
+07:43.011	ID:3	[DBG : mqtt-client] Publish!
+07:43.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:43.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:44.322	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 4869 ms
+07:44.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:44.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:45.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:45.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:46.192	ID:1	[DBG : mqtt-client] Publishing
+07:46.192	ID:1	[DBG : mqtt-client] Publish!
+07:46.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:46.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:47.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:47.571	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 6325 ms
+07:47.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:48.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:48.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:49.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:49.748	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 6737 ms
+07:49.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:50.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:50.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:51.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:51.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:52.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:52.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:53.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:53.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:54.153	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 7961 ms
+07:54.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:54.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:55.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:55.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:56.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:56.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:57.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:57.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:58.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:58.921	ID:5	[DBG : mqtt-client] Connecting (1)
+07:59.421	ID:5	[DBG : mqtt-client] Connecting (1)
+07:59.921	ID:5	[DBG : mqtt-client] Connecting (1)
+08:00.421	ID:5	[DBG : mqtt-client] Connecting (1)
+08:00.921	ID:5	[DBG : mqtt-client] Connecting (1)
+08:01.421	ID:5	[DBG : mqtt-client] Connecting (1)
+08:01.921	ID:5	[DBG : mqtt-client] Connecting (1)
+08:02.421	ID:5	[DBG : mqtt-client] Connecting (1)
+08:02.921	ID:5	[DBG : mqtt-client] Connecting (1)
+08:03.421	ID:5	[DBG : mqtt-client] Connecting (1)
+08:03.921	ID:5	[DBG : mqtt-client] Connecting (1)
+08:04.421	ID:5	[DBG : mqtt-client] Connecting (1)
+08:04.921	ID:5	[DBG : mqtt-client] Connecting (1)
+08:05.125	ID:5	[DBG : mqtt-client] Application has a MQTT connection
+08:05.421	ID:5	[DBG : mqtt-client] Subscribing!
+08:05.495	ID:5	[DBG : mqtt-client] Application is subscribed to topic successfully
+08:09.453	ID:4	[DBG : mqtt-client] Publishing
+08:09.453	ID:4	[DBG : mqtt-client] Publish!
+08:11.246	ID:2	[DBG : mqtt-client] Publishing
+08:11.246	ID:2	[DBG : mqtt-client] Publish!
+08:13.011	ID:3	[DBG : mqtt-client] Publishing
+08:13.011	ID:3	[DBG : mqtt-client] Publish!
+08:13.360	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 3907 ms
+08:15.344	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 4098 ms
+08:16.192	ID:1	[DBG : mqtt-client] Publishing
+08:16.192	ID:1	[DBG : mqtt-client] Publish!
+08:17.696	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 4685 ms
+08:30.575	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 14383 ms
+08:35.421	ID:5	[DBG : mqtt-client] Publishing
+08:35.421	ID:5	[DBG : mqtt-client] Publish!
+08:39.453	ID:4	[DBG : mqtt-client] Publishing
+08:39.453	ID:4	[DBG : mqtt-client] Publish!
+08:40.091	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 4670 ms
+08:41.246	ID:2	[DBG : mqtt-client] Publishing
+08:41.246	ID:2	[DBG : mqtt-client] Publish!
+08:43.011	ID:3	[DBG : mqtt-client] Publishing
+08:43.011	ID:3	[DBG : mqtt-client] Publish!
+08:43.041	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 3588 ms
+08:44.756	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 3510 ms
+08:46.192	ID:1	[DBG : mqtt-client] Publishing
+08:46.192	ID:1	[DBG : mqtt-client] Publish!
+08:48.908	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 5897 ms
+08:53.815	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 7623 ms
+09:05.421	ID:5	[DBG : mqtt-client] Publishing
+09:05.421	ID:5	[DBG : mqtt-client] Publish!
+09:09.453	ID:4	[DBG : mqtt-client] Publishing
+09:09.453	ID:4	[DBG : mqtt-client] Publish!
+09:11.246	ID:2	[DBG : mqtt-client] Publishing
+09:11.246	ID:2	[DBG : mqtt-client] Publish!
+09:11.899	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 6478 ms
+09:13.011	ID:3	[DBG : mqtt-client] Publishing
+09:13.011	ID:3	[DBG : mqtt-client] Publish!
+09:16.192	ID:1	[DBG : mqtt-client] Publishing
+09:16.192	ID:1	[DBG : mqtt-client] Publish!
+09:16.289	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 6836 ms
+09:16.931	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 5685 ms
+09:18.063	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 5052 ms
+09:23.128	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 6936 ms
+09:35.421	ID:5	[DBG : mqtt-client] Publishing
+09:35.421	ID:5	[DBG : mqtt-client] Publish!
+09:39.453	ID:4	[DBG : mqtt-client] Publishing
+09:39.453	ID:4	[DBG : mqtt-client] Publish!
+09:41.131	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 5710 ms
+09:41.177	ID:6	# [1024 bytes, no line ending]: `?[`ￄﾌￄ`?[`ￄﾌￄ`?[`ￄﾌ...
+09:41.246	ID:2	[DBG : mqtt-client] Publishing
+09:41.246	ID:2	[DBG : mqtt-client] Publish!
+09:43.011	ID:3	[DBG : mqtt-client] Publishing
+09:43.011	ID:3	[DBG : mqtt-client] Publish!
+09:44.977	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 5524 ms
+09:46.192	ID:1	[DBG : mqtt-client] Publishing
+09:46.192	ID:1	[DBG : mqtt-client] Publish!
+09:47.164	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 5918 ms
+09:50.360	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 7349 ms
+09:55.474	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 9282 ms
+10:05.421	ID:5	[DBG : mqtt-client] Publishing
+10:05.421	ID:5	[DBG : mqtt-client] Publish!
+10:09.453	ID:4	[DBG : mqtt-client] Publishing
+10:09.453	ID:4	[DBG : mqtt-client] Publish!
+10:10.910	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 5489 ms
+10:11.246	ID:2	[DBG : mqtt-client] Publishing
+10:11.246	ID:2	[DBG : mqtt-client] Publish!
+10:13.011	ID:3	[DBG : mqtt-client] Publishing
+10:13.011	ID:3	[DBG : mqtt-client] Publish!
+10:15.475	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 6022 ms
+10:16.192	ID:1	[DBG : mqtt-client] Publishing
+10:16.192	ID:1	[DBG : mqtt-client] Publish!
+10:17.466	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 6220 ms
+10:19.282	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 6271 ms
+10:22.875	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 6683 ms
+10:35.421	ID:5	[DBG : mqtt-client] Publishing
+10:35.421	ID:5	[DBG : mqtt-client] Publish!
+10:39.453	ID:4	[DBG : mqtt-client] Publishing
+10:39.453	ID:4	[DBG : mqtt-client] Publish!
+10:41.178	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 5757 ms
+10:41.246	ID:2	[DBG : mqtt-client] Publishing
+10:41.246	ID:2	[DBG : mqtt-client] Publish!
+10:43.011	ID:3	[DBG : mqtt-client] Publishing
+10:43.011	ID:3	[DBG : mqtt-client] Publish!
+10:45.828	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 6375 ms
+10:46.192	ID:1	[DBG : mqtt-client] Publishing
+10:46.192	ID:1	[DBG : mqtt-client] Publish!
+10:49.103	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 7857 ms
+10:53.449	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 10438 ms
+10:56.984	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 10792 ms
+11:05.421	ID:5	[DBG : mqtt-client] Publishing
+11:05.421	ID:5	[DBG : mqtt-client] Publish!
+11:09.453	ID:4	[DBG : mqtt-client] Publishing
+11:09.453	ID:4	[DBG : mqtt-client] Publish!
+11:10.808	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 5387 ms
+11:11.246	ID:2	[DBG : mqtt-client] Publishing
+11:11.246	ID:2	[DBG : mqtt-client] Publish!
+11:13.011	ID:3	[DBG : mqtt-client] Publishing
+11:13.011	ID:3	[DBG : mqtt-client] Publish!
+11:16.192	ID:1	[DBG : mqtt-client] Publishing
+11:16.192	ID:1	[DBG : mqtt-client] Publish!
+11:19.368	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 9915 ms
+11:26.753	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 15507 ms
+11:28.180	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 11988 ms
+11:29.826	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 16815 ms
+11:35.421	ID:5	[DBG : mqtt-client] Publishing
+11:35.421	ID:5	[DBG : mqtt-client] Publish!
+11:39.453	ID:4	[DBG : mqtt-client] Publishing
+11:39.453	ID:4	[DBG : mqtt-client] Publish!
+11:40.891	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 5470 ms
+11:41.246	ID:2	[DBG : mqtt-client] Publishing
+11:41.246	ID:2	[DBG : mqtt-client] Publish!
+11:43.011	ID:3	[DBG : mqtt-client] Publishing
+11:43.011	ID:3	[DBG : mqtt-client] Publish!
+11:46.192	ID:1	[DBG : mqtt-client] Publishing
+11:46.192	ID:1	[DBG : mqtt-client] Publish!
+11:46.978	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 7525 ms
+11:56.049	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 13038 ms
+11:56.063	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 14817 ms
+11:57.817	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 11625 ms
+12:05.421	ID:5	[DBG : mqtt-client] Publishing
+12:05.421	ID:5	[DBG : mqtt-client] Publish!
+12:09.453	ID:4	[DBG : mqtt-client] Publishing
+12:09.453	ID:4	[DBG : mqtt-client] Publish!
+12:11.246	ID:2	[DBG : mqtt-client] Publishing
+12:11.246	ID:2	[DBG : mqtt-client] Publish!
+12:11.315	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 5894 ms
+12:11.408	ID:6	# [1024 bytes, no line ending]: 4?[[2ￓￒ5Pￄ{"d":{"Pl...
+12:13.011	ID:3	[DBG : mqtt-client] Publishing
+12:13.011	ID:3	[DBG : mqtt-client] Publish!
+12:15.535	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 6082 ms
+12:16.192	ID:1	[DBG : mqtt-client] Publishing
+12:16.192	ID:1	[DBG : mqtt-client] Publish!
+12:17.108	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 5862 ms
+12:18.936	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 5925 ms
+12:22.130	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 5938 ms
+12:35.421	ID:5	[DBG : mqtt-client] Publishing
+12:35.421	ID:5	[DBG : mqtt-client] Publish!
+12:39.453	ID:4	[DBG : mqtt-client] Publishing
+12:39.453	ID:4	[DBG : mqtt-client] Publish!
+12:40.697	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 5276 ms
+12:41.246	ID:2	[DBG : mqtt-client] Publishing
+12:41.246	ID:2	[DBG : mqtt-client] Publish!
+12:43.011	ID:3	[DBG : mqtt-client] Publishing
+12:43.011	ID:3	[DBG : mqtt-client] Publish!
+12:45.866	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 6413 ms
+12:46.192	ID:1	[DBG : mqtt-client] Publishing
+12:46.192	ID:1	[DBG : mqtt-client] Publish!
+12:48.252	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 7006 ms
+12:51.420	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 8409 ms
+12:53.987	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 7795 ms
+13:05.421	ID:5	[DBG : mqtt-client] Publishing
+13:05.421	ID:5	[DBG : mqtt-client] Publish!
+13:09.453	ID:4	[DBG : mqtt-client] Publishing
+13:09.453	ID:4	[DBG : mqtt-client] Publish!
+13:11.246	ID:2	[DBG : mqtt-client] Publishing
+13:11.246	ID:2	[DBG : mqtt-client] Publish!
+13:13.011	ID:3	[DBG : mqtt-client] Publishing
+13:13.011	ID:3	[DBG : mqtt-client] Publish!
+13:15.676	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 6223 ms
+13:15.771	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 10350 ms
+13:16.192	ID:1	[DBG : mqtt-client] Publishing
+13:16.192	ID:1	[DBG : mqtt-client] Publish!
+13:17.227	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 5981 ms
+13:20.226	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 7215 ms
+13:24.702	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 8510 ms
+13:35.421	ID:5	[DBG : mqtt-client] Publishing
+13:35.421	ID:5	[DBG : mqtt-client] Publish!
+13:39.453	ID:4	[DBG : mqtt-client] Publishing
+13:39.453	ID:4	[DBG : mqtt-client] Publish!
+13:41.019	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 5598 ms
+13:41.246	ID:2	[DBG : mqtt-client] Publishing
+13:41.246	ID:2	[DBG : mqtt-client] Publish!
+13:43.011	ID:3	[DBG : mqtt-client] Publishing
+13:43.011	ID:3	[DBG : mqtt-client] Publish!
+13:46.192	ID:1	[DBG : mqtt-client] Publishing
+13:46.192	ID:1	[DBG : mqtt-client] Publish!
+13:46.442	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 6989 ms
+13:46.453	ID:6	orm":"cooja","Seq #"`4?[2ￓￒIPￄ	ﾡ:10,"Uptime (sec)":729,"Def Rout`4?[,ﾤuOPￄE{"d":{"Platform":"cooja","Seq #"`4?[32ￓￒIPￄPￂe":"fe80::206:6:6:6","RSSI (dBm)`4?[ￕ<SIPￄt]2ﾷiot-2/evt/status/fmt/json`4?[,ﾤuOPￄkￚ:10,"Uptime (sec)":730,"Def Rout`4?[S2ￓￒIPￄ":-28,"Node":4,"Sim Temp (deg C)`4?[<SIPￄﾗ{"d":{"Platform":"cooja","Seq #"`4?[4,ﾤuOPￄﾳe":"fe80::206:6:6:6","RSSI (dBm)`-?[s2ￓￒIPￄﾓￚ":30.50,"RTT (ms)":7525}}`4?[<SIPￄﾵ*:10,"Uptime (sec)":732,"Def Rout`4?[T,ﾤuOPￄdB":-28,"Node":2,"Sim Temp (deg C)`?[ﾌ2ￓￒMPￄﾖ`4?[ￖￏﾇPￄ(R2ﾷiot-2/evt/status/fmt/json`4?[5<SIPￄDe":"fe80::206:6:6:6","RSSI (dBm)`.?[t,ﾤuOPￄ":26.11,"RTT (ms)":14817}}`4?[ￏﾇPￄ|ﾌ{"d":{"Platform":"cooja","Seq #"`4?[U<SIPￄﾱﾓ":-24,"Node":3,"Sim Temp (deg C)`?[ﾎ,ﾤuSPￄ$`4?[ￏﾇPￄi:10,"Uptime (sec)":736,"Def Rout`.?[u<SIPￄB&":34.72,"RTT (ms)":13038}}`4?[6ￏﾇPￄﾱ9e":"fe80::206:6:6:6","RSSI (dBm)`?[ﾏ<SMPￄCw`4?[VￏﾇPￄgﾊ":-22,"Node":1,"Sim Temp (deg C)`.?[vￏﾇPￄ":16.02,"RTT (ms)":11625}}`?[ﾐￏﾇPￄk`4?[ﾏPLPￄﾂ2ﾵiot-2/evt/status/fmt/json`4?[;ﾏPLPￄAﾹ{"d":{"Platform":"cooja","Seq #"`4?[[ﾏPLPￄ*:9,"Uptime (sec)":755,"Def Route`4?[{ﾏPLPￄTￋ":"fe80::206:6:6:6","RSSI (dBm)"`4?[ﾛﾏPLPￄ:-25,"Node":5,"Sim Temp (deg C)"`,?[ﾻﾏPLPￄﾙﾯ:17.56,"RTT (ms)":5894}}`4?[ﾌ2ￓￒMPￄￇ2ﾶiot-2/evt/status/fmt/json`?[ￓﾏPPPￄﾼﾚ`4?[ﾬ2ￓￒMPￄX{"d":{"Platform":"cooja","Seq #"`4?[ﾎ,ﾤuSPￄ*L2ﾶiot-2/evt/status/fmt/json`4?[ￌ2ￓￒMPￄ:11,"Uptime (sec)":759,"Def Rout`4?[ﾮ,ﾤuSPￄ~ﾇ{"d":{"Platform":"cooja","Seq #"`4?[2ￓￒMPￄPe":"fe80::206:6:6:6","RSSI (dBm)`4?[ﾏ<SMPￄsﾞ2ﾶiot-2/evt/status/fmt/json`4?[ￎ,ﾤuSPￄg:11,"Uptime (sec)":760,"Def Rout`4?[2ￓￒMPￄS":-28,"Node":4,"Sim Temp (deg C)`4?[,ﾤuSPￄﾳ4e":"fe80::206:6:6:6","RSSI (dBm)`-?[,2ￓￒMPￄﾔ":28.28,"RTT (ms)":6082}}`4?[ﾏ<SMPￄsﾞ2ﾶiot-2/evt/status/fmt/json`4?[,ﾤuSPￄcﾄ":-28,"Node":2,"Sim Temp (deg C)`?[E2ￓￒQPￄﾖ8`4?[ﾯ<SMPￄￇ{"d":{"Platform":"cooja","Seq #"`4?[ﾐￏﾇPￄ'ﾓ2ﾶiot-2/evt/status/fmt/json`-?[.,ﾤuSPￄ@":27.84,"RTT (ms)":5862}}`4?[ￏ<SMPￄﾰl:11,"Uptime (sec)":762,"Def Rout`4?[ﾰￏﾇPￄ{ￎ{"d":{"Platform":"cooja","Seq #"`?[G,ﾤuWPￄg`4?[<SMPￄﾆe":"fe80::206:6:6:6","RSSI (dBm)`4?[ￏﾇPￄd]:11,"Uptime (sec)":766,"Def Rout`4?[<SMPￄﾰￕ":-24,"Node":3,"Sim Temp (deg C)`4?[ￏﾇPￄﾰ{e":"fe80::206:6:6:6","RSSI (dBm)`-?[/<SMPￄ6ﾚ":34.85,"RTT (ms)":5925}}`4?[ￏﾇPￄfￌ":-22,"Node":1,"Sim Temp (deg C)`?[H<SQPￄBﾺ`-?[0ￏﾇPￄﾑ":17.15,"RTT (ms)":5938}}`?[IￏﾇPￄﾮ`4?[ￓﾏPPPￄￃ2ﾶiot-2/evt/status/fmt/json`4?[ﾏPPPￄ@{"d":{"Platform":"cooja","Seq #"`4?[ﾏPPPￄ(ﾍ:10,"Uptime (sec)":785,"Def Rout`4?[3ﾏPPPￄuﾪe":"fe80::206:6:6:6","RSSI (dBm)`4?[SﾏPPPￄ(":-25,"Node":5,"Sim Temp (deg C)`-?[sﾏPPPￄﾻﾽ":16.11,"RTT (ms)":5276}}`4?[E2ￓￒQPￄￆ]2ﾶiot-2/evt/status/fmt/json`4?[e2ￓￒQPￄﾛ{"d":{"Platform":"cooja","Seq #"`4?[G,ﾤuWPￄ)ﾍ2ﾶiot-2/evt/status/fmt/json`4?[ﾅ2ￓￒQPￄ':12,"Uptime (sec)":789,"Def Rout`4?[g,ﾤuWPￄ}ￊ{"d":{"Platform":"cooja","Seq #"`4?[ﾥ2ￓￒQPￄOHe":"fe80::206:6:6:6","RSSI (dBm)`4?[H<SQPￄr2ﾶiot-2/evt/status/fmt/json`4?[ﾇ,ﾤuWPￄb_:12,"Uptime (sec)":790,"Def Rout`4?[ￅ2ￓￒQPￄﾕ":-28,"Node":4,"Sim Temp (deg C)`4?[h<SQPￄￇ{"d":{"Platform":"cooja","Seq #"`4?[ﾧ,ﾤuWPￄﾲwe":"fe80::206:6:6:6","RSSI (dBm)`-?[2ￓￒQPￄﾐ^":26.36,"RTT (ms)":6413}}`4?[ﾈ<SQPￄﾫﾯ:12,"Uptime (sec)":792,"Def Rout`4?[ￇ,ﾤuWPￄbￇ":-28,"Node":2,"Sim Temp (deg C)`?[2ￓￒUPￄﾕ{`4?[ﾨ<SQPￄe":"fe80::206:6:6:6","RSSI (dBm)`?[ﾌﾏPTPￄﾻ`-?[,ﾤuWPￄﾕ":30.14,"RTT (ms)":7006}}`4?[IￏﾇPￄ&ￔ2ﾶiot-2/evt/status/fmt/json`4?[<SQPￄﾰ":-24,"Node":3,"Sim Temp (deg C)`?[	,ﾤu[Pￄﾪ`-?[<SQPￄ3":34.38,"RTT (ms)":8409}}`4?[iￏﾇPￄ{{"d":{"Platform":"cooja","Seq #"`?[	<SUPￄA`4?[ﾉￏﾇPￄ_ﾠ:12,"Uptime (sec)":796,"Def Rout`4?[ﾩￏﾇPￄﾯﾾe":"fe80::206:6:6:6","RSSI (dBm)`4?[ￏﾇPￄf":-22,"Node":1,"Sim Temp (deg C)`-?[ￏﾇPￄￇ":18.58,"RTT (ms)":7795}}`?[	ￏﾇPￄ`4?[ﾌﾏPTPￄ2ﾷiot-2/evt/status/fmt/json`4?[ﾬﾏPTPￄ@@{"d":{"Platform":"cooja","Seq #"`4?[ￌﾏPTPￄ-ￏ:11,"Uptime (sec)":815,"Def Rout`4?[ﾏPTPￄte":"fe80::206:6:6:6","RSSI (dBm)`4?[ﾏPTPￄ(:":-25,"Node":5,"Sim Temp (deg C)`.?[,ﾏPTPￄﾶ":15.88,"RTT (ms)":10350}}`4?[2ￓￒUPￄￅﾞ2ﾶiot-2/evt/status/fmt/json`4?[	2ￓￒUPￄ{"d":{"Platform":"cooja","Seq #"`?[FﾏPXPￄﾻ`4?[	,ﾤu[Pￄ(ￎ2ﾶiot-2/evt/status/fmt/json`4?[	>2ￓￒUPￄi:13,"Uptime (sec)":819,"Def Rout`4?[	<SUPￄr 2ﾶiot-2/evt/status/fmt/json`4?[	 ,ﾤu[Pￄ}{"d":{"Platform":"cooja","Seq #"`4?[	^2ￓￒUPￄNﾋe":"fe80::206:6:6:6","RSSI (dBm)`4?[	!<SUPￄￆ_{"d":{"Platform":"cooja","Seq #"`4?[	@,ﾤu[Pￄgﾡ:13,"Uptime (sec)":820,"Def Rout`4?[	~2ￓￒUPￄ":-28,"Node":4,"Sim Temp (deg C)`4?[	A<SUPￄﾰ:13,"Uptime (sec)":822,"Def Rout`-?[	ﾞ2ￓￒUPￄﾏﾥ":24.08,"RTT (ms)":6223}}`4?[	`,ﾤu[Pￄﾱﾺe":"fe80::206:6:6:6","RSSI (dBm)`4?[	ￏﾇPￄ&2ﾶiot-2/evt/status/fmt/json`4?[	a<SUPￄe":"fe80::206:6:6:6","RSSI (dBm)`4?[	ﾀ,ﾤu[Pￄb
+13:49.007	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 7761 ms
+13:50.616	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 7605 ms
+13:56.460	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 10268 ms
+14:05.421	ID:5	[DBG : mqtt-client] Publishing
+14:05.421	ID:5	[DBG : mqtt-client] Publish!
+14:09.453	ID:4	[DBG : mqtt-client] Publishing
+14:09.453	ID:4	[DBG : mqtt-client] Publish!
+14:10.660	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 5239 ms
+14:11.246	ID:2	[DBG : mqtt-client] Publishing
+14:11.246	ID:2	[DBG : mqtt-client] Publish!
+14:12.727	ID:6	":-28,"Node":2,"Sim Temp (deg C)`?[	ﾷ2ￓￒYPￄﾔﾾ`4?[	ﾁ<SUPￄﾯ[":-24,"Node":3,"Sim Temp (deg C)`-?[	ﾠ,ﾤu[Pￄￎ":31.49,"RTT (ms)":5981}}`-?[	ﾡ<SUPￄ?%":34.22,"RTT (ms)":7215}}`?[	ﾹ,ﾤu_Pￄ`4?[	ￏﾇPￄ&2ﾶiot-2/evt/status/fmt/json`?[	ﾺ<SYPￄA@`4?[	"ￏﾇPￄzT{"d":{"Platform":"cooja","Seq #"`4?[	BￏﾇPￄd:13,"Uptime (sec)":826,"Def Rout`4?[	bￏﾇPￄﾯe":"fe80::206:6:6:6","RSSI (dBm)`4?[	ﾂￏﾇPￄeR":-22,"Node":1,"Sim Temp (deg C)`-?[	ﾢￏﾇPￄ":20.30,"RTT (ms)":8510}}`?[	ﾻￏﾇPￄ4`4?[FﾏPXPￄD2ﾶiot-2/evt/status/fmt/json`4?[fﾏPXPￄ?ﾂ{"d":{"Platform":"cooja","Seq #"`4?[ﾆﾏPXPￄ):12,"Uptime (sec)":845,"Def Rout`4?[ﾦﾏPXPￄt/e":"fe80::206:6:6:6","RSSI (dBm)`4?[ￆﾏPXPￄ'|":-25,"Node":5,"Sim Temp (deg C)`4?[	ﾷ2ￓￒYPￄￄ2ﾶiot-2/evt/status/fmt/json`-?[ﾏPXPￄﾴ<":14.72,"RTT (ms)":5598}}`4?[	ￗ2ￓￒYPￄ!{"d":{"Platform":"cooja","Seq #"`?[ﾏP\Pￄﾺb`4?[	ﾹ,ﾤu_Pￄ(2ﾶiot-2/evt/status/fmt/json`4?[	2ￓￒYPￄﾬ:14,"Uptime (sec)":849,"Def Rout`4?[	,ﾤu_Pￄ|P{"d":{"Platform":"cooja","Seq #"`4?[
+14:13.011	ID:3	[DBG : mqtt-client] Publishing
+14:13.011	ID:3	[DBG : mqtt-client] Publish!
+14:13.753	ID:6	2ￓￒYPￄMￎe":"fe80::206:6:6:6","RSSI (dBm)`4?[	ﾺ<SYPￄqa2ﾶiot-2/evt/status/fmt/json`4?[	,ﾤu_Pￄb:14,"Uptime (sec)":850,"Def Rout`4?[
+14:14.502	ID:6	72ￓￒYPￄ":-28,"Node":4,"Sim Temp (deg C)`4?[
+14:14.541	ID:6	,ﾤu_Pￄﾰe":"fe80::206:6:6:6","RSSI (dBm)`-?[
+14:15.613	ID:6	W2ￓￒYPￄﾅ":22.34,"RTT (ms)":6989}}`4?[
+14:15.837	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 6384 ms
+14:15.850	ID:6	9,ﾤu_PￄaM":-28,"Node":2,"Sim Temp (deg C)`?[
+14:16.192	ID:1	[DBG : mqtt-client] Publishing
+14:16.192	ID:1	[DBG : mqtt-client] Publish!
+14:16.576	ID:6	p2ￓￒ]Pￄﾔ`4?[	ﾻￏﾇPￄ%U2ﾷiot-2/evt/status/fmt/json`-?[
+14:17.537	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 6291 ms
+14:17.556	ID:6	Y,ﾤu_Pￄ":32.69,"RTT (ms)":7761}}`4?[	ﾺ<SYPￄqa2ﾶiot-2/evt/status/fmt/json`4?[	ￛￏﾇPￄyﾗ{"d":{"Platform":"cooja","Seq #"`?[
+14:19.415	ID:6	r,ﾤucPￄ0`4?[	ￚ<SYPￄￅﾢ{"d":{"Platform":"cooja","Seq #"`4?[	ￏﾇPￄ`%:14,"Uptime (sec)":856,"Def Rout`4?[	<SYPￄﾬ4:14,"Uptime (sec)":852,"Def Rout`4?[
+14:19.446	ID:6	ￏﾇPￄﾮDe":"fe80::206:6:6:6","RSSI (dBm)`4?[
+14:20.353	ID:6	<SYPￄOe":"fe80::206:6:6:6","RSSI (dBm)`4?[
+14:20.389	ID:6	;ￏﾇPￄdﾕ":-22,"Node":1,"Sim Temp (deg C)`4?[
+14:21.215	ID:6	:<SYPￄﾮﾞ":-24,"Node":3,"Sim Temp (deg C)`.?[
+14:21.266	ID:6	[ￏﾇPￄ%":21.81,"RTT (ms)":10268}}`-?[
+14:23.329	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 7137 ms
+14:23.356	ID:6	Z<SYPￄ3f":32.79,"RTT (ms)":7605}}`?[
+14:23.369	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 10358 ms
+14:23.388	ID:6	uￏﾇPￄv`?[
+14:35.421	ID:5	[DBG : mqtt-client] Publishing
+14:35.421	ID:5	[DBG : mqtt-client] Publish!
+14:39.453	ID:4	[DBG : mqtt-client] Publishing
+14:39.453	ID:4	[DBG : mqtt-client] Publish!
+14:39.491	ID:6	s<S]Pￄ@ﾃ`4?[ﾏP\Pￄﾅ2ﾶiot-2/evt/status/fmt/json`4?[	ﾏP\Pￄ>ￅ{"d":{"Platform":"cooja","Seq #"`4?[	?ﾏP\Pￄ$T:13,"Uptime (sec)":875,"Def Rout`4?[	_ﾏP\Pￄsre":"fe80::206:6:6:6","RSSI (dBm)`4?[	ﾏP\Pￄ&":-25,"Node":5,"Sim Temp (deg C)`-?[	ﾟﾏP\Pￄﾵﾃ":14.92,"RTT (ms)":5239}}`4?[
+14:39.642	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 4221 ms
+14:41.246	ID:2	[DBG : mqtt-client] Publishing
+14:41.246	ID:2	[DBG : mqtt-client] Publish!
+14:41.269	ID:6	p2ￓￒ]Pￄￄ 2ﾶiot-2/evt/status/fmt/json!`?[	ﾸﾏP`Pￄﾹﾥ`4?[
+14:41.367	ID:6	r,ﾤucPￄ'P2ﾶiot-2/evt/status/fmt/json!`4?[
+14:42.768	ID:6	ﾐ2ￓￒ]Pￄd{"d":{"Platform":"cooja","Seq #"`4?[
+14:43.011	ID:3	[DBG : mqtt-client] Publishing
+14:43.011	ID:3	[DBG : mqtt-client] Publish!
+14:43.021	ID:6	ﾒ,ﾤucPￄ{ﾓ{"d":{"Platform":"cooja","Seq #"`4?[
+14:43.892	ID:6	s<S]Pￄpﾡ2ﾷiot-2/evt/status/fmt/json!`4?[
+14:44.105	ID:6	ﾲ,ﾤucPￄ^':15,"Uptime (sec)":880,"Def Rout`4?[
+14:44.127	ID:6	ﾓ<S]Pￄￄ{"d":{"Platform":"cooja","Seq #"`4?[
+14:44.186	ID:6	ￒ,ﾤucPￄﾰ@e":"fe80::206:6:6:6","RSSI (dBm)`4?[
+14:44.217	ID:6	ﾳ<S]Pￄﾧw:15,"Uptime (sec)":882,"Def Rout`4?[
+14:45.741	ID:6	,ﾤucPￄ`ﾐ":-28,"Node":2,"Sim Temp (deg C)`4?[
+14:45.924	ID:6	ﾐ2ￓￒ]Pￄd{"d":{"Platform":"cooja","Seq #"`-?[,ﾤucPￄP":34.34,"RTT (ms)":6291}}`4?[
+14:46.192	ID:1	[DBG : mqtt-client] Publishing
+14:46.192	ID:1	[DBG : mqtt-client] Publish!
+14:46.202	ID:6	ￓ<S]Pￄﾒe":"fe80::206:6:6:6","RSSI (dBm)`4?[
+14:47.719	ID:6	uￏﾇPￄ$ﾖ2ﾶiot-2/evt/status/fmt/json!`4?[
+14:48.961	ID:6	ﾐ2ￓￒ]Pￄd{"d":{"Platform":"cooja","Seq #"`4?[
+14:49.834	ID:6	uￏﾇPￄ$ﾖ2ﾶiot-2/evt/status/fmt/json!`-?[,ﾤucPￄP":34.34,"RTT (ms)":6291}}`4?[
+14:49.845	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 8599 ms
+14:50.966	ID:6	ﾰ2ￓￒ]Pￄ:15,"Uptime (sec)":879,"Def Rout`?[+,ﾤugPￄs`?[+,ﾤugPￄs`4?[
+14:51.285	ID:6	uￏﾇPￄ$ﾖ2ﾶiot-2/evt/status/fmt/json!`4?[
+14:51.520	ID:6	ￓ<S]Pￄﾒe":"fe80::206:6:6:6","RSSI (dBm)`4?[
+14:51.569	ID:6	2ￓￒ]PￄMe":"fe80::206:6:6:6","RSSI (dBm)`4?[
+14:51.589	ID:6	ﾕￏﾇPￄx{"d":{"Platform":"cooja","Seq #"`4?[
+14:52.440	ID:6	<S]Pￄﾭ":-24,"Node":3,"Sim Temp (deg C)`4?[
+14:52.462	ID:6	2ￓￒ]Pￄ^":-28,"Node":4,"Sim Temp (deg C)`4?[
+14:53.581	ID:6	ﾵￏﾇPￄ[g:15,"Uptime (sec)":886,"Def Rout`.?[<S]Pￄ<r":31.95,"RTT (ms)":10358}}`-?[2ￓￒ]Pￄﾔ)":20.00,"RTT (ms)":6384}}`4?[
+14:53.606	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 10595 ms
+14:55.398	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 15945 ms
+14:55.423	ID:6	ￕￏﾇPￄﾭﾆe":"fe80::206:6:6:6","RSSI (dBm)`?[-<SaPￄ?ￅ`4?[
+14:58.033	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 11841 ms
+15:05.421	ID:5	[DBG : mqtt-client] Publishing
+15:05.421	ID:5	[DBG : mqtt-client] Publish!
+15:07.351	ID:6	ￏﾇPￄcￗ":-22,"Node":1,"Sim Temp (deg C)`?[)2ￓￒaPￄﾓD`-?[ￏﾇPￄﾗ":23.80,"RTT (ms)":7137}}`?[.ￏﾇPￄﾹ`4?[	ﾸﾏP`Pￄￆ2ﾶiot-2/evt/status/fmt/json`4?[	ﾏP`Pￄ>{"d":{"Platform":"cooja","Seq #"`4?[	ﾏP`Pￄ)ﾖ:14,"Uptime (sec)":905,"Def Rout`4?[
+15:08.269	ID:6	ﾏP`Pￄrﾵe":"fe80::206:6:6:6","RSSI (dBm)`4?[
+15:09.109	ID:6	8ﾏP`Pￄ&":-25,"Node":5,"Sim Temp (deg C)`-?[
+15:09.453	ID:4	[DBG : mqtt-client] Publishing
+15:09.453	ID:4	[DBG : mqtt-client] Publish!
+15:10.777	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 5356 ms
+15:10.816	ID:6	XﾏP`Pￄﾵￏ":16.09,"RTT (ms)":4221}}`4?[)2ￓￒaPￄￃ`2ﾷiot-2/evt/status/fmt/json#`4?[I2ￓￒaPￄﾧ{"d":{"Platform":"cooja","Seq #"`?[
+15:11.246	ID:2	[DBG : mqtt-client] Publishing
+15:11.246	ID:2	[DBG : mqtt-client] Publish!
+15:13.011	ID:3	[DBG : mqtt-client] Publishing
+15:13.011	ID:3	[DBG : mqtt-client] Publish!
+15:15.389	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 5936 ms
+15:16.192	ID:1	[DBG : mqtt-client] Publishing
+15:16.192	ID:1	[DBG : mqtt-client] Publish!
+15:17.080	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 5834 ms
+15:19.670	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 6659 ms
+15:23.313	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 7121 ms
+15:35.421	ID:5	[DBG : mqtt-client] Publishing
+15:35.421	ID:5	[DBG : mqtt-client] Publish!
+15:35.463	ID:6	qﾏPdPￄﾸ`4?[+,ﾤugPￄ&ﾑ2ﾶiot-2/evt/status/fmt/json#`4?[i2ￓￒaPￄ1:16,"Uptime (sec)":909,"Def Rout`4?[ﾉ2ￓￒaPￄLTe":"fe80::206:6:6:6","RSSI (dBm)`4?[K,ﾤugPￄzￖ{"d":{"Platform":"cooja","Seq #"`4?[-<SaPￄo2ﾷiot-2/evt/status/fmt/json#`4?[ﾩ2ￓￒaPￄﾡ":-28,"Node":4,"Sim Temp (deg C)`4?[k,ﾤugPￄci:16,"Uptime (sec)":910,"Def Rout`4?[M<SaPￄￄ'{"d":{"Platform":"cooja","Seq #"`.?[2ￓￒaPￄﾉ/":18.39,"RTT (ms)":15945}}`4?[ﾋ,ﾤugPￄﾯﾃe":"fe80::206:6:6:6","RSSI (dBm)`4?[m<SaPￄﾬﾸ:16,"Uptime (sec)":912,"Def Rout`4?[ﾫ,ﾤugPￄ_ￓ":-28,"Node":2,"Sim Temp (deg C)`?[2ￓￒePￄﾒﾆ`4?[.ￏﾇPￄ#ￖ2ﾷiot-2/evt/status/fmt/json#`4?[ﾍ<SaPￄￔe":"fe80::206:6:6:6","RSSI (dBm)`-?[ￋ,ﾤugPￄﾓ":35.00,"RTT (ms)":8599}}`4?[ﾭ<SaPￄﾭ#":-24,"Node":3,"Sim Temp (deg C)`4?[NￏﾇPￄx{"d":{"Platform":"cooja","Seq #"`?[,ﾤukPￄﾶ`.?[ￍ<SaPￄ3":30.09,"RTT (ms)":10595}}`4?[nￏﾇPￄ`ﾩ:16,"Uptime (sec)":916,"Def Rout`4?[ﾎￏﾇPￄﾬe":"fe80::206:6:6:6","RSSI (dBm)`?[<SePￄ?`4?[ﾮￏﾇPￄc":-22,"Node":1,"Sim Temp (deg C)`.?[ￎￏﾇPￄﾦ":25.90,"RTT (ms)":11841}}`?[ￏﾇPￄ`4?[
+15:36.166	ID:6	qﾏPdPￄ2ﾶiot-2/evt/status/fmt/json!`4?[
+15:36.243	ID:6	ﾑﾏPdPￄ=K{"d":{"Platform":"cooja","Seq #"`4?[
+15:36.927	ID:6	ﾱﾏPdPￄ$:15,"Uptime (sec)":935,"Def Rout`4?[
+15:38.005	ID:6	ﾏPdPￄqe":"fe80::206:6:6:6","RSSI (dBm)`4?[
+15:39.453	ID:4	[DBG : mqtt-client] Publishing
+15:39.453	ID:4	[DBG : mqtt-client] Publish!
+15:40.504	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 5083 ms
+15:41.246	ID:2	[DBG : mqtt-client] Publishing
+15:41.246	ID:2	[DBG : mqtt-client] Publish!
+15:43.011	ID:3	[DBG : mqtt-client] Publishing
+15:43.011	ID:3	[DBG : mqtt-client] Publish!
+15:46.192	ID:1	[DBG : mqtt-client] Publishing
+15:46.192	ID:1	[DBG : mqtt-client] Publish!
+15:46.222	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 6769 ms
+15:48.472	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 7226 ms
+15:50.280	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 7269 ms
+15:53.909	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 7717 ms
+16:05.421	ID:5	[DBG : mqtt-client] Publishing
+16:05.421	ID:5	[DBG : mqtt-client] Publish!
+16:09.453	ID:4	[DBG : mqtt-client] Publishing
+16:09.453	ID:4	[DBG : mqtt-client] Publish!
+16:10.921	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 5500 ms
+16:11.246	ID:2	[DBG : mqtt-client] Publishing
+16:11.246	ID:2	[DBG : mqtt-client] Publish!
+16:13.011	ID:3	[DBG : mqtt-client] Publishing
+16:13.011	ID:3	[DBG : mqtt-client] Publish!
+16:16.192	ID:1	[DBG : mqtt-client] Publishing
+16:16.192	ID:1	[DBG : mqtt-client] Publish!
+16:17.932	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 6686 ms
+16:19.807	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 6796 ms
+16:23.040	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 6848 ms
+16:31.356	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 21903 ms
+16:35.421	ID:5	[DBG : mqtt-client] Publishing
+16:35.421	ID:5	[DBG : mqtt-client] Publish!
+16:39.453	ID:4	[DBG : mqtt-client] Publishing
+16:39.453	ID:4	[DBG : mqtt-client] Publish!
+16:40.843	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 5422 ms
+16:41.246	ID:2	[DBG : mqtt-client] Publishing
+16:41.246	ID:2	[DBG : mqtt-client] Publish!
+16:43.011	ID:3	[DBG : mqtt-client] Publishing
+16:43.011	ID:3	[DBG : mqtt-client] Publish!
+16:45.456	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 6003 ms
+16:46.192	ID:1	[DBG : mqtt-client] Publishing
+16:46.192	ID:1	[DBG : mqtt-client] Publish!
+16:47.503	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 6257 ms
+16:49.929	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 6918 ms
