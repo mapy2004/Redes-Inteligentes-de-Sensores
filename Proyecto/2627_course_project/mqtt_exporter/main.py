@@ -1,19 +1,6 @@
 #!/usr/bin/env python3
 
-"""MQTT exporter: Contiki-NG mqtt-client (nRF52840 dongle) -> Prometheus.
-
-Se suscribe al topic que publica el ejemplo examples/mqtt-client de
-Contiki-NG (iot-2/evt/status/fmt/json), extrae la temperatura y otros
-campos del JSON y los expone en :9000 para Prometheus.
-
-Payload esperado (ejemplo):
-  {"d":{"Platform":"nrf","Seq #":12,"Uptime (sec)":360,
-        "Def Route":"fe80::...","RSSI (dBm)":-62,
-        "On-Chip Temp (deg C)":24.75}}
-
-Tambien acepta un numero suelto (p. ej. "24.75"), como hacia la
-version anterior con el topic "Temp".
-"""
+"""MQTT exporter: Contiki-NG mqtt-client -> Prometheus."""
 
 import json
 import logging
@@ -49,7 +36,7 @@ logging.basicConfig(level=logging.INFO, handlers=handlers,
 LOG = logging.getLogger("mqtt-exporter")
 
 # ---------------------------------------------------------------------------
-# Metricas Prometheus (se mantienen los nombres antiguos: number_msgs, temp)
+# Metricas Prometheus
 # ---------------------------------------------------------------------------
 prom_msg_counter = Counter("number_msgs", "Number of received messages")
 prom_temp_gauge = Gauge("temp", "Temperature [Celsius Degrees]")
