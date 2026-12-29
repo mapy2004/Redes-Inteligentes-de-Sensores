@@ -1,0 +1,645 @@
+00:00.236	ID:2	[INFO: Main      ] Starting Contiki-NG-release/v5.1-dirty
+00:00.236	ID:2	[INFO: Main      ] - Routing: RPL Lite
+00:00.236	ID:2	[INFO: Main      ] - Net: sicslowpan
+00:00.236	ID:2	[INFO: Main      ] - MAC: CSMA
+00:00.236	ID:2	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.236	ID:2	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.236	ID:2	[INFO: Main      ] Node ID: 2
+00:00.236	ID:2	[INFO: Main      ] Link-layer address: 0002.0002.0002.0002
+00:00.236	ID:2	[INFO: Main      ] Tentative link-local IPv6 address: fe80::202:2:2:2
+00:00.236	ID:2	MQTT Client Process
+00:00.236	ID:2	[DBG : mqtt-client] Init MQTT version 3
+00:00.250	ID:6	[INFO: Main      ] Starting Contiki-NG-release/v5.1-dirty
+00:00.250	ID:6	[INFO: Main      ] - Routing: RPL Lite
+00:00.250	ID:6	[INFO: Main      ] - Net: sicslowpan
+00:00.250	ID:6	[INFO: Main      ] - MAC: CSMA
+00:00.250	ID:6	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.250	ID:6	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.250	ID:6	[INFO: Main      ] Node ID: 6
+00:00.250	ID:6	[INFO: Main      ] Link-layer address: 0006.0006.0006.0006
+00:00.250	ID:6	[INFO: Main      ] Tentative link-local IPv6 address: fe80::206:6:6:6
+00:00.250	ID:6	[INFO: RPL BR    ] Contiki-NG Border Router started
+00:00.250	ID:6	[INFO: BR        ] RPL-Border router started
+00:00.348	ID:4	[INFO: Main      ] Starting Contiki-NG-release/v5.1-dirty
+00:00.348	ID:4	[INFO: Main      ] - Routing: RPL Lite
+00:00.348	ID:4	[INFO: Main      ] - Net: sicslowpan
+00:00.348	ID:4	[INFO: Main      ] - MAC: CSMA
+00:00.348	ID:4	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.348	ID:4	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.348	ID:4	[INFO: Main      ] Node ID: 4
+00:00.348	ID:4	[INFO: Main      ] Link-layer address: 0004.0004.0004.0004
+00:00.348	ID:4	[INFO: Main      ] Tentative link-local IPv6 address: fe80::204:4:4:4
+00:00.348	ID:4	MQTT Client Process
+00:00.348	ID:4	[DBG : mqtt-client] Init MQTT version 3
+00:00.382	ID:1	[INFO: Main      ] Starting Contiki-NG-release/v5.1-dirty
+00:00.382	ID:1	[INFO: Main      ] - Routing: RPL Lite
+00:00.382	ID:1	[INFO: Main      ] - Net: sicslowpan
+00:00.382	ID:1	[INFO: Main      ] - MAC: CSMA
+00:00.382	ID:1	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.382	ID:1	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.382	ID:1	[INFO: Main      ] Node ID: 1
+00:00.382	ID:1	[INFO: Main      ] Link-layer address: 0001.0001.0001.0001
+00:00.382	ID:1	[INFO: Main      ] Tentative link-local IPv6 address: fe80::201:1:1:1
+00:00.382	ID:1	MQTT Client Process
+00:00.382	ID:1	[DBG : mqtt-client] Init MQTT version 3
+00:00.715	ID:5	[INFO: Main      ] Starting Contiki-NG-release/v5.1-dirty
+00:00.715	ID:5	[INFO: Main      ] - Routing: RPL Lite
+00:00.715	ID:5	[INFO: Main      ] - Net: sicslowpan
+00:00.715	ID:5	[INFO: Main      ] - MAC: CSMA
+00:00.715	ID:5	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.715	ID:5	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.715	ID:5	[INFO: Main      ] Node ID: 5
+00:00.715	ID:5	[INFO: Main      ] Link-layer address: 0005.0005.0005.0005
+00:00.715	ID:5	[INFO: Main      ] Tentative link-local IPv6 address: fe80::205:5:5:5
+00:00.715	ID:5	MQTT Client Process
+00:00.715	ID:5	[DBG : mqtt-client] Init MQTT version 3
+00:00.899	ID:3	[INFO: Main      ] Starting Contiki-NG-release/v5.1-dirty
+00:00.899	ID:3	[INFO: Main      ] - Routing: RPL Lite
+00:00.899	ID:3	[INFO: Main      ] - Net: sicslowpan
+00:00.899	ID:3	[INFO: Main      ] - MAC: CSMA
+00:00.899	ID:3	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.899	ID:3	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.899	ID:3	[INFO: Main      ] Node ID: 3
+00:00.899	ID:3	[INFO: Main      ] Link-layer address: 0003.0003.0003.0003
+00:00.899	ID:3	[INFO: Main      ] Tentative link-local IPv6 address: fe80::203:3:3:3
+00:00.899	ID:3	MQTT Client Process
+00:00.899	ID:3	[DBG : mqtt-client] Init MQTT version 3
+00:01.250	ID:6	?P[INFO: BR        ] Waiting for prefix
+00:01.250	ID:6	[INFO: BR        ] Server IPv6 addresses:
+00:01.250	ID:6	[INFO: BR        ]   fd01::206:6:6:6
+00:01.250	ID:6	[INFO: BR        ]   fe80::206:6:6:6
+00:08.236	ID:2	[DBG : mqtt-client] Registered. Connect attempt 1
+00:08.487	ID:2	[DBG : mqtt-client] Connecting (1)
+00:08.899	ID:3	[DBG : mqtt-client] Registered. Connect attempt 1
+00:08.987	ID:2	[DBG : mqtt-client] Connecting (1)
+00:09.150	ID:3	[DBG : mqtt-client] Connecting (1)
+00:09.487	ID:2	[DBG : mqtt-client] Connecting (1)
+00:09.650	ID:3	[DBG : mqtt-client] Connecting (1)
+00:09.987	ID:2	[DBG : mqtt-client] Connecting (1)
+00:10.150	ID:3	[DBG : mqtt-client] Connecting (1)
+00:10.487	ID:2	[DBG : mqtt-client] Connecting (1)
+00:10.650	ID:3	[DBG : mqtt-client] Connecting (1)
+00:10.987	ID:2	[DBG : mqtt-client] Connecting (1)
+00:11.150	ID:3	[DBG : mqtt-client] Connecting (1)
+00:11.487	ID:2	[DBG : mqtt-client] Connecting (1)
+00:11.650	ID:3	[DBG : mqtt-client] Connecting (1)
+00:11.719	ID:5	[DBG : mqtt-client] Registered. Connect attempt 1
+00:11.970	ID:5	[DBG : mqtt-client] Connecting (1)
+00:11.987	ID:2	[DBG : mqtt-client] Connecting (1)
+00:12.098	ID:4	[DBG : mqtt-client] Registered. Connect attempt 1
+00:12.132	ID:1	[DBG : mqtt-client] Registered. Connect attempt 1
+00:12.150	ID:3	[DBG : mqtt-client] Connecting (1)
+00:12.349	ID:4	[DBG : mqtt-client] Connecting (1)
+00:12.372	ID:3	[DBG : mqtt-client] Application has a MQTT connection
+00:12.383	ID:1	[DBG : mqtt-client] Connecting (1)
+00:12.470	ID:5	[DBG : mqtt-client] Connecting (1)
+00:12.487	ID:2	[DBG : mqtt-client] Connecting (1)
+00:12.650	ID:3	[DBG : mqtt-client] Subscribing!
+00:12.692	ID:3	[DBG : mqtt-client] Application is subscribed to topic successfully
+00:12.849	ID:4	[DBG : mqtt-client] Connecting (1)
+00:12.883	ID:1	[DBG : mqtt-client] Connecting (1)
+00:12.970	ID:5	[DBG : mqtt-client] Connecting (1)
+00:12.987	ID:2	[DBG : mqtt-client] Connecting (1)
+00:13.349	ID:4	[DBG : mqtt-client] Connecting (1)
+00:13.383	ID:1	[DBG : mqtt-client] Connecting (1)
+00:13.470	ID:5	[DBG : mqtt-client] Connecting (1)
+00:13.487	ID:2	[DBG : mqtt-client] Connecting (1)
+00:13.849	ID:4	[DBG : mqtt-client] Connecting (1)
+00:13.883	ID:1	[DBG : mqtt-client] Connecting (1)
+00:13.970	ID:5	[DBG : mqtt-client] Connecting (1)
+00:13.987	ID:2	[DBG : mqtt-client] Connecting (1)
+00:14.349	ID:4	[DBG : mqtt-client] Connecting (1)
+00:14.383	ID:1	[DBG : mqtt-client] Connecting (1)
+00:14.470	ID:5	[DBG : mqtt-client] Connecting (1)
+00:14.487	ID:2	[DBG : mqtt-client] Connecting (1)
+00:14.669	ID:2	[DBG : mqtt-client] Application has a MQTT connection
+00:14.849	ID:4	[DBG : mqtt-client] Connecting (1)
+00:14.883	ID:1	[DBG : mqtt-client] Connecting (1)
+00:14.975	ID:5	[DBG : mqtt-client] Connecting (1)
+00:14.987	ID:2	[DBG : mqtt-client] Subscribing!
+00:15.038	ID:2	[DBG : mqtt-client] Application is subscribed to topic successfully
+00:15.349	ID:4	[DBG : mqtt-client] Connecting (1)
+00:15.383	ID:1	[DBG : mqtt-client] Connecting (1)
+00:15.475	ID:5	[DBG : mqtt-client] Connecting (1)
+00:15.602	ID:1	[DBG : mqtt-client] Application has a MQTT connection
+00:15.849	ID:4	[DBG : mqtt-client] Connecting (1)
+00:15.883	ID:1	[DBG : mqtt-client] Subscribing!
+00:15.929	ID:1	[DBG : mqtt-client] Application is subscribed to topic successfully
+00:15.975	ID:5	[DBG : mqtt-client] Connecting (1)
+00:16.349	ID:4	[DBG : mqtt-client] Connecting (1)
+00:16.475	ID:5	[DBG : mqtt-client] Connecting (1)
+00:16.849	ID:4	[DBG : mqtt-client] Connecting (1)
+00:16.975	ID:5	[DBG : mqtt-client] Connecting (1)
+00:17.349	ID:4	[DBG : mqtt-client] Connecting (1)
+00:17.475	ID:5	[DBG : mqtt-client] Connecting (1)
+00:17.849	ID:4	[DBG : mqtt-client] Connecting (1)
+00:17.975	ID:5	[DBG : mqtt-client] Connecting (1)
+00:18.088	ID:5	[DBG : mqtt-client] Application has a MQTT connection
+00:18.349	ID:4	[DBG : mqtt-client] Connecting (1)
+00:18.475	ID:5	[DBG : mqtt-client] Subscribing!
+00:18.535	ID:5	[DBG : mqtt-client] Application is subscribed to topic successfully
+00:18.849	ID:4	[DBG : mqtt-client] Connecting (1)
+00:19.349	ID:4	[DBG : mqtt-client] Connecting (1)
+00:19.849	ID:4	[DBG : mqtt-client] Connecting (1)
+00:20.349	ID:4	[DBG : mqtt-client] Connecting (1)
+00:20.424	ID:4	[DBG : mqtt-client] Application has a MQTT connection
+00:20.849	ID:4	[DBG : mqtt-client] Subscribing!
+00:20.943	ID:4	[DBG : mqtt-client] Application is subscribed to topic successfully
+00:42.650	ID:3	[DBG : mqtt-client] Publishing
+00:42.650	ID:3	[DBG : mqtt-client] Publish!
+00:43.768	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 1118 ms
+00:44.987	ID:2	[DBG : mqtt-client] Publishing
+00:44.987	ID:2	[DBG : mqtt-client] Publish!
+00:45.636	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 649 ms
+00:45.883	ID:1	[DBG : mqtt-client] Publishing
+00:45.883	ID:1	[DBG : mqtt-client] Publish!
+00:46.411	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 528 ms
+00:48.475	ID:5	[DBG : mqtt-client] Publishing
+00:48.475	ID:5	[DBG : mqtt-client] Publish!
+00:49.347	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 872 ms
+00:50.849	ID:4	[DBG : mqtt-client] Publishing
+00:50.849	ID:4	[DBG : mqtt-client] Publish!
+00:51.412	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 563 ms
+01:12.650	ID:3	[DBG : mqtt-client] Publishing
+01:12.650	ID:3	[DBG : mqtt-client] Publish!
+01:13.368	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 718 ms
+01:14.987	ID:2	[DBG : mqtt-client] Publishing
+01:14.987	ID:2	[DBG : mqtt-client] Publish!
+01:15.854	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 867 ms
+01:15.883	ID:1	[DBG : mqtt-client] Publishing
+01:15.883	ID:1	[DBG : mqtt-client] Publish!
+01:16.457	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 574 ms
+01:18.475	ID:5	[DBG : mqtt-client] Publishing
+01:18.475	ID:5	[DBG : mqtt-client] Publish!
+01:19.627	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 1152 ms
+01:20.849	ID:4	[DBG : mqtt-client] Publishing
+01:20.849	ID:4	[DBG : mqtt-client] Publish!
+01:21.535	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 686 ms
+01:42.650	ID:3	[DBG : mqtt-client] Publishing
+01:42.650	ID:3	[DBG : mqtt-client] Publish!
+01:43.057	ID:6	`?[`ￄﾌￄ`?[`ￄﾌￄ`?[`ￄﾌￄ`?[`ￄﾌￄ`?[`ￄﾌￄ`?[jPￄﾣl`4?[jPￄhyMMQIsdpￂZd:wsn:mqtt-clien`4?[!jPￄzt:000200020002mqtt-client-user`#?[AjPￄDname	AUTHTOKEN`?[`ￄﾌￄ`?[`ￄﾌￄ`?[RG#VPￄ.`4?[RG#VPￄMMQIsdpￂZd:wsn:mqtt-clien`4?[!RG#VPￄht:000300030003mqtt-client-user`?[`ￄﾌￄ`?[`ￄﾌￄ`#?[ARG#VPￄￎﾬname	AUTHTOKEN`?[7ﾪﾢjPBￖￜ`?[PRG#ZPￄ-ﾳ`/?[PRG#ZPￄHﾂiot-2/cmd/+/fmt/json`?[kRG#_Pￄ-ﾓ`?[`ￄﾌￄ`?[`ￄﾌￄ`?[`ￄﾌￄ`?[PjￔPￄﾣ`?[`ￄﾌￄ`?[ￊtPￄﾫ\`4?[ￊtPￄpiMMQIsdpￂZd:wsn:mqtt-clien`4?[!ￊtPￄat:000500050005mqtt-client-user`#?[AￊtPￄLname	AUTHTOKEN`/?[PjￔPￄiﾯﾂiot-2/cmd/+/fmt/json`?[kjPￄﾢ`?[`ￄﾌￄ`?[`ￄﾌￄ`?[xﾲ3Pￄxﾊ`4?[xﾲ3Pￄ=ﾗMMQIsdpￂZd:wsn:mqtt-clien`4?[!xﾲ3Pￄﾲﾛt:000100010001mqtt-client-user`#?[Axﾲ3Pￄ1name	AUTHTOKEN`?[Pxﾲ7Pￄx7`/?[Pxﾲ7Pￄ>ￍﾂiot-2/cmd/+/fmt/json`?[kxﾲ<Pￄx`?[ﾚﾃPￄ*`4?[ﾚﾃPￄMMQIsdpￂZd:wsn:mqtt-clien`4?[!ﾚﾃPￄdt:000400040004mqtt-client-user`#?[AﾚﾃPￄￊﾩname	AUTHTOKEN`?[5ﾋￛPBﾷ`?[ￎ,ﾩPBﾞ`?[PￊxPￄﾫ	`/?[PￊxPￄqﾟﾂiot-2/cmd/+/fmt/json`?[kￊ}Pￄﾪ`?[ C*(PAO/`?[PﾚﾇPￄ)ﾰ`/?[PﾚﾇPￄEﾂiot-2/cmd/+/fmt/json`?[kﾚﾌPￄ)ﾐ`?[ﾋￗJ[uPBf`4?[kRG#_Pￄ]2ﾤiot-2/evt/status/fmt/json`4?[ﾋRG#_Pￄﾱ{"d":{"Platform":"cooja","Seq #"`4?[ﾫRG#_Pￄ>:1,"Uptime (sec)":41,"Def Route"`4?[ￋRG#_Pￄ)ﾋ:"fe80::206:6:6:6","RSSI (dBm)":`4?[RG#_Pￄﾚ-64,"Node":3,"Sim Temp (deg C)":`?[RG#_Pￄ28.00}}`?[RG#cPￄ,`4?[kjPￄￓF2ﾤiot-2/evt/status/fmt/json`4?[ﾋjPￄ'\{"d":{"Platform":"cooja","Seq #"`4?[ﾫjPￄﾴ+:1,"Uptime (sec)":44,"Def Route"`4?[ￋjPￄﾞ:"fe80::206:6:6:6","RSSI (dBm)":`4?[jPￄS-85,"Node":2,"Sim Temp (deg C)":`?[jPￄﾓa34.70}}`?[jPￄﾢN`4?[kxﾲ<Pￄﾨd2ﾤiot-2/evt/status/fmt/json`4?[ﾋxﾲ<Pￄy{"d":{"Platform":"cooja","Seq #"`4?[ﾫxﾲ<PￄﾉH:1,"Uptime (sec)":45,"Def Route"`4?[ￋxﾲ<Pￄt:"fe80::206:6:6:6","RSSI (dBm)":`4?[xﾲ<Pￄs-67,"Node":1,"Sim Temp (deg C)":`?[xﾲ<Pￄh|27.71}}`?[xﾲ@Pￄwl`4?[kￊ}Pￄￛ62ﾤiot-2/evt/status/fmt/json`4?[ﾋￊ}Pￄ/L{"d":{"Platform":"cooja","Seq #"`4?[ﾫￊ}Pￄﾼ:1,"Uptime (sec)":47,"Def Route"`4?[ￋￊ}Pￄﾦ:"fe80::206:6:6:6","RSSI (dBm)":`4?[ￊ}PￄB-69,"Node":5,"Sim Temp (deg C)":`?[ￊ}PￄﾝO16.70}}`?[ￊﾁPￄﾪ>`4?[kﾚﾌPￄY2ﾤiot-2/evt/status/fmt/json`4?[ﾋﾚﾌPￄﾭ{"d":{"Platform":"cooja","Seq #"`4?[ﾫﾚﾌPￄ9ￆ:1,"Uptime (sec)":50,"Def Route"`4?[ￋﾚﾌPￄ%ﾈ:"fe80::206:6:6:6","RSSI (dBm)":`4?[ﾚﾌPￄﾓ-77,"Node":4,"Sim Temp (deg C)":`?[ﾚﾌPￄ16.48}}`?[ﾚﾐPￄ(`4?[RG#cPￄ]#2ﾴiot-2/evt/status/fmt/json`4?[2RG#cPￄﾱJ{"d":{"Platform":"cooja","Seq #"`4?[RRG#cPￄ;:2,"Uptime (sec)":71,"Def Route"`4?[rRG#cPￄ(:"fe80::206:6:6:6","RSSI (dBm)":`4?[ﾒRG#cPￄIW-64,"RTT (ms)":1118,"Node":3,"Si`+?[ﾲRG#cPￄﾛ;m Temp (deg C)":26.23}}`?[RG#gPￄ,-`4?[jPￄￒﾊ2ﾳiot-2/evt/status/fmt/json`4?[2jPￄ&ﾱ{"d":{"Platform":"cooja","Seq #"`4?[RjPￄﾰ:2,"Uptime (sec)":74,"Def Route"`4?[rjPￄﾞF:"fe80::206:6:6:6","RSSI (dBm)":`4?[ﾒjPￄP-85,"RTT (ms)":649,"Node":2,"Sim`*?[ﾲjPￄﾵn Temp (deg C)":34.30}}`?[jPￄﾡﾔ`4?[xﾲ@Pￄﾧﾨ2ﾳiot-2/evt/status/fmt/json`4?[2xﾲ@Pￄￎ{"d":{"Platform":"cooja","Seq #"`4?[Rxﾲ@Pￄﾅﾜ:2,"Uptime (sec)":75,"Def Route"`4?[rxﾲ@Pￄsd:"fe80::206:6:6:6","RSSI (dBm)":`4?[ﾒxﾲ@Pￄﾺr-67,"RTT (ms)":528,"Node":1,"Sim`*?[ﾲxﾲ@Pￄﾁﾋ Temp (deg C)":29.72}}`?[xﾲDPￄvﾲ`4?[ￊﾁPￄￚz2ﾳiot-2/evt/status/fmt/json`4?[2ￊﾁPￄ.ﾡ{"d":{"Platform":"cooja","Seq #"`4?[RￊﾁPￄﾸl:2,"Uptime (sec)":77,"Def Route"`4?[rￊﾁPￄﾦ6:"fe80::206:6:6:6","RSSI (dBm)":`4?[ﾒￊﾁPￄG-69,"RTT (ms)":872,"Node":5,"Sim`*?[ﾲￊﾁPￄﾴY Temp (deg C)":18.87}}`?[ￊﾅPￄﾩﾄ`4?[ﾚﾐPￄY!2ﾳiot-2/evt/status/fmt/json`4?[2ﾚﾐPￄﾭG{"d":{"Platform":"cooja","Seq #"`4?[RﾚﾐPￄ6:2,"Uptime (sec)":80,"Def Route"`4?[rﾚﾐPￄ$:"fe80::206:6:6:6","RSSI (dBm)":`4?[ﾒﾚﾐPￄd-77,"RTT (ms)":563,"Node":4,"Sim`*?[ﾲﾚﾐPￄ; Temp (deg C)":15.31}}`?[ﾚﾔPￄ(+`4?[RG#gPￄ\f2ﾴiot-2/evt/status/fmt/json	`4?[RG#gPￄﾰﾏ{"d":{"Platform":"cooja","Seq #"`4?[	RG#gPￄﾇ:3,"Uptime (sec)":101,"Def Route`4?[)RG#gPￄￃﾡ":"fe80::206:6:6:6","RSSI (dBm)"`4?[IRG#gPￄ
+01:43.256	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 606 ms
+01:44.987	ID:2	[DBG : mqtt-client] Publishing
+01:44.987	ID:2	[DBG : mqtt-client] Publish!
+01:45.655	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 668 ms
+01:45.883	ID:1	[DBG : mqtt-client] Publishing
+01:45.883	ID:1	[DBG : mqtt-client] Publish!
+01:46.382	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 499 ms
+01:48.475	ID:5	[DBG : mqtt-client] Publishing
+01:48.475	ID:5	[DBG : mqtt-client] Publish!
+01:49.048	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 573 ms
+01:50.849	ID:4	[DBG : mqtt-client] Publishing
+01:50.849	ID:4	[DBG : mqtt-client] Publish!
+01:51.748	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 899 ms
+02:12.650	ID:3	[DBG : mqtt-client] Publishing
+02:12.650	ID:3	[DBG : mqtt-client] Publish!
+02:13.233	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 583 ms
+02:14.987	ID:2	[DBG : mqtt-client] Publishing
+02:14.987	ID:2	[DBG : mqtt-client] Publish!
+02:15.883	ID:1	[DBG : mqtt-client] Publishing
+02:15.883	ID:1	[DBG : mqtt-client] Publish!
+02:15.893	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 906 ms
+02:16.443	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 560 ms
+02:18.475	ID:5	[DBG : mqtt-client] Publishing
+02:18.475	ID:5	[DBG : mqtt-client] Publish!
+02:19.277	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 802 ms
+02:20.849	ID:4	[DBG : mqtt-client] Publishing
+02:20.849	ID:4	[DBG : mqtt-client] Publish!
+02:21.478	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 629 ms
+02:42.650	ID:3	[DBG : mqtt-client] Publishing
+02:42.650	ID:3	[DBG : mqtt-client] Publish!
+02:43.181	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 531 ms
+02:44.987	ID:2	[DBG : mqtt-client] Publishing
+02:44.987	ID:2	[DBG : mqtt-client] Publish!
+02:45.883	ID:1	[DBG : mqtt-client] Publishing
+02:45.883	ID:1	[DBG : mqtt-client] Publish!
+02:46.150	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 1163 ms
+02:46.644	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 761 ms
+02:48.475	ID:5	[DBG : mqtt-client] Publishing
+02:48.475	ID:5	[DBG : mqtt-client] Publish!
+02:49.042	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 567 ms
+02:50.849	ID:4	[DBG : mqtt-client] Publishing
+02:50.849	ID:4	[DBG : mqtt-client] Publish!
+02:51.429	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 580 ms
+03:12.650	ID:3	[DBG : mqtt-client] Publishing
+03:12.650	ID:3	[DBG : mqtt-client] Publish!
+03:13.254	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 604 ms
+03:14.987	ID:2	[DBG : mqtt-client] Publishing
+03:14.987	ID:2	[DBG : mqtt-client] Publish!
+03:15.546	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 559 ms
+03:15.883	ID:1	[DBG : mqtt-client] Publishing
+03:15.883	ID:1	[DBG : mqtt-client] Publish!
+03:16.479	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 596 ms
+03:18.475	ID:5	[DBG : mqtt-client] Publishing
+03:18.475	ID:5	[DBG : mqtt-client] Publish!
+03:19.061	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 586 ms
+03:20.849	ID:4	[DBG : mqtt-client] Publishing
+03:20.849	ID:4	[DBG : mqtt-client] Publish!
+03:21.453	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 604 ms
+03:42.650	ID:3	[DBG : mqtt-client] Publishing
+03:42.650	ID:3	[DBG : mqtt-client] Publish!
+03:43.245	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 595 ms
+03:44.987	ID:2	[DBG : mqtt-client] Publishing
+03:44.987	ID:2	[DBG : mqtt-client] Publish!
+03:45.144	ID:6	ￋ:-64,"RTT (ms)":718,"Node":3,"Si`+?[iRG#gPￄﾚﾃm Temp (deg C)":24.13}}`?[ﾀRG#kPￄ+r`4?[jPￄￍ2ﾴiot-2/evt/status/fmt/json	`4?[jPￄ%{"d":{"Platform":"cooja","Seq #"`4?[jPￄr:3,"Uptime (sec)":104,"Def Route`4?[(jPￄ9	":"fe80::206:6:6:6","RSSI (dBm)"`4?[HjPￄ~-:-85,"RTT (ms)":867,"Node":2,"Si`+?[hjPￄm Temp (deg C)":34.63}}`?[jPￄﾠ`4?[xﾲDPￄﾦ2ﾴiot-2/evt/status/fmt/json	`4?[xﾲDPￄ{"d":{"Platform":"cooja","Seq #"`4?[xﾲDPￄￍﾐ:3,"Uptime (sec)":105,"Def Route`4?[(xﾲDPￄ'":"fe80::206:6:6:6","RSSI (dBm)"`4?[HxﾲDPￄ[I:-67,"RTT (ms)":574,"Node":1,"Si`+?[hxﾲDPￄm Temp (deg C)":31.62}}`?[xﾲHPￄu`4?[ￊﾅPￄﾼ2ﾵiot-2/evt/status/fmt/json	`4?[ￊﾅPￄ-{"d":{"Platform":"cooja","Seq #"`4?[ￊﾅPￄb:3,"Uptime (sec)":107,"Def Route`4?[(ￊﾅPￄ@":"fe80::206:6:6:6","RSSI (dBm)"`4?[HￊﾅPￄ:-69,"RTT (ms)":1152,"Node":5,"S`,?[hￊﾅPￄH0im Temp (deg C)":19.97}}`?[ﾀￊﾉPￄﾨ`4?[ﾚﾔPￄXd2ﾴiot-2/evt/status/fmt/json	`4?[ﾚﾔPￄﾬﾍ{"d":{"Platform":"cooja","Seq #"`4?[ﾚﾔPￄﾄ:3,"Uptime (sec)":110,"Def Route`4?[(ﾚﾔPￄﾟ":"fe80::206:6:6:6","RSSI (dBm)"`4?[HﾚﾔPￄﾾ:-77,"RTT (ms)":686,"Node":4,"Si`+?[hﾚﾔPￄﾘ|m Temp (deg C)":15.52}}`?[ﾚﾘPￄ'p`4?[ﾀRG#kPￄ[ﾩ2ﾴiot-2/evt/status/fmt/json`4?[ﾠRG#kPￄﾯￔ{"d":{"Platform":"cooja","Seq #"`4?[ￛￜRG#kPￄﾆL:4,"Uptime (sec)":131,"Def Route`4?[RG#kPￄￂ":"fe80::206:6:6:6","RSSI (dBm)"`4?[RG#kPￄ:-64,"RTT (ms)":606,"Node":3,"Si`+?[ RG#kPￄﾛￊm Temp (deg C)":22.11}}`?[7RG#oPￄ*ﾷ`4?[jPￄ2ﾴiot-2/evt/status/fmt/json`4?[ﾟjPￄ%<{"d":{"Platform":"cooja","Seq #"`4?[jPￄﾳ:4,"Uptime (sec)":134,"Def Route`4?[jPￄ8N":"fe80::206:6:6:6","RSSI (dBm)"`4?[jPￄ~r:-85,"RTT (ms)":668,"Node":2,"Si`+?[jPￄ,m Temp (deg C)":32.79}}`?[6jPￄﾠ`4?[xﾲHPￄﾦ.2ﾴiot-2/evt/status/fmt/json`4?[ﾟxﾲHPￄY{"d":{"Platform":"cooja","Seq #"`4?[xﾲHPￄￌ:4,"Uptime (sec)":135,"Def Route`4?[xﾲHPￄl":"fe80::206:6:6:6","RSSI (dBm)"`4?[xﾲHPￄVﾌ:-67,"RTT (ms)":499,"Node":1,"Si`+?[xﾲHPￄMm Temp (deg C)":33.28}}`?[6xﾲLPￄu<`4?[ﾀￊﾉPￄ2ﾴiot-2/evt/status/fmt/json`4?[ﾠￊﾉPￄ-+{"d":{"Platform":"cooja","Seq #"`4?[ￛￜￊﾉPￄﾢ:4,"Uptime (sec)":137,"Def Route`4?[ￊﾉPￄ@=":"fe80::206:6:6:6","RSSI (dBm)"`4?[ￊﾉPￄﾎY:-69,"RTT (ms)":573,"Node":5,"Si`+?[ ￊﾉPￄ m Temp (deg C)":22.29}}`?[7ￊﾍPￄﾨ`4?[ﾚﾘPￄWﾧ2ﾴiot-2/evt/status/fmt/json`4?[ﾟﾚﾘPￄﾫￒ{"d":{"Platform":"cooja","Seq #"`4?[ﾚﾘPￄﾃI:4,"Uptime (sec)":140,"Def Route`4?[ﾚﾘPￄﾾ":"fe80::206:6:6:6","RSSI (dBm)"`4?[ﾚﾘPￄ:-77,"RTT (ms)":899,"Node":4,"Si`+?[ﾚﾘPￄﾒￃm Temp (deg C)":15.37}}`?[6ﾚﾜPￄ&ﾵ`4?[7RG#oPￄZ2ﾴiot-2/evt/status/fmt/json`4?[WRG#oPￄﾯ{"d":{"Platform":"cooja","Seq #"`4?[wRG#oPￄﾅﾍ:5,"Uptime (sec)":161,"Def Route`4?[ﾗRG#oPￄￂ+":"fe80::206:6:6:6","RSSI (dBm)"`4?[ﾷRG#oPￄN:-64,"RTT (ms)":583,"Node":3,"Si`+?[ￗRG#oPￄﾗm Temp (deg C)":20.25}}`?[RG#sPￄ)`4?[6jPￄS2ﾴiot-2/evt/status/fmt/json`4?[VjPￄ$ﾁ{"d":{"Platform":"cooja","Seq #"`4?[vjPￄ:5,"Uptime (sec)":164,"Def Route`4?[ﾖjPￄ7ﾓ":"fe80::206:6:6:6","RSSI (dBm)"`4?[ﾶjPￄ|ﾽ:-85,"RTT (ms)":906,"Node":2,"Si`+?[ￖjPￄqm Temp (deg C)":31.84}}`4?[6xﾲLPￄﾥq2ﾴiot-2/evt/status/fmt/json`4?[VxﾲLPￄﾞ{"d":{"Platform":"cooja","Seq #"`?[jPￄﾟc`4?[vxﾲLPￄￌ:5,"Uptime (sec)":165,"Def Route`4?[ﾖxﾲLPￄﾱ":"fe80::206:6:6:6","RSSI (dBm)"`4?[ﾶxﾲLPￄ]ￔ:-67,"RTT (ms)":560,"Node":1,"Si`+?[ￖxﾲLPￄﾒm Temp (deg C)":34.13}}`?[xﾲPPￄtﾁ`4?[7ￊﾍPￄB2ﾴiot-2/evt/status/fmt/json`4?[WￊﾍPￄ,p{"d":{"Platform":"cooja","Seq #"`4?[wￊﾍPￄ:5,"Uptime (sec)":167,"Def Route`4?[ﾗￊﾍPￄ?ﾂ":"fe80::206:6:6:6","RSSI (dBm)"`4?[ﾷￊﾍPￄﾋﾥ:-69,"RTT (ms)":802,"Node":5,"Si`+?[ￗￊﾍPￄ]m Temp (deg C)":23.90}}`?[ￊﾑPￄﾧR`4?[6ﾚﾜPￄV2ﾴiot-2/evt/status/fmt/json`4?[VﾚﾜPￄﾫ{"d":{"Platform":"cooja","Seq #"`4?[vﾚﾜPￄﾂﾊ:5,"Uptime (sec)":170,"Def Route`4?[ﾖﾚﾜPￄﾾ)":"fe80::206:6:6:6","RSSI (dBm)"`4?[ﾶﾚﾜPￄN:-77,"RTT (ms)":629,"Node":4,"Si`+?[ￖﾚﾜPￄﾓm Temp (deg C)":14.96}}`?[ﾚﾠPￄ%`4?[RG#sPￄZ/2ﾴiot-2/evt/status/fmt/json`4?[RG#sPￄﾮ^{"d":{"Platform":"cooja","Seq #"`4?[.RG#sPￄﾄￎ:6,"Uptime (sec)":191,"Def Route`4?[NRG#sPￄp":"fe80::206:6:6:6","RSSI (dBm)"`4?[nRG#sPￄﾘ:-64,"RTT (ms)":531,"Node":3,"Si`+?[ﾎRG#sPￄﾙJm Temp (deg C)":18.53}}`?[ﾥRG#wPￄ)A`4?[jPￄￏﾕ2ﾵiot-2/evt/status/fmt/json`4?[jPￄ#ￆ{"d":{"Platform":"cooja","Seq #"`4?[-jPￄ5:6,"Uptime (sec)":194,"Def Route`4?[MjPￄ6":"fe80::206:6:6:6","RSSI (dBm)"`4?[mjPￄￜ:-85,"RTT (ms)":1163,"Node":2,"S`,?[ﾍjPￄLim Temp (deg C)":30.42}}`?[ﾥjPￄﾞﾧ`4?[xﾲPPￄﾤﾴ2ﾴiot-2/evt/status/fmt/json`4?[xﾲPPￄ{"d":{"Platform":"cooja","Seq #"`4?[-xﾲPPￄￋS:6,"Uptime (sec)":195,"Def Route`4?[MxﾲPPￄ":"fe80::206:6:6:6","RSSI (dBm)"`4?[mxﾲPPￄZ:-67,"RTT (ms)":761,"Node":1,"Si`+?[ﾍxﾲPPￄￗm Temp (deg C)":35.03}}`?[ﾤxﾲTPￄsￆ`4?[ￊﾑPￄￗﾅ2ﾴiot-2/evt/status/fmt/json`4?[ￊﾑPￄ+ﾵ{"d":{"Platform":"cooja","Seq #"`4?[.ￊﾑPￄ$:6,"Uptime (sec)":197,"Def Route`4?[NￊﾑPￄ>ￇ":"fe80::206:6:6:6","RSSI (dBm)"`4?[nￊﾑPￄﾈ:-69,"RTT (ms)":567,"Node":5,"Si`+?[ﾎￊﾑPￄﾥm Temp (deg C)":26.37}}`?[ﾥￊﾕPￄﾦﾗ`4?[ﾚﾠPￄV-2ﾴiot-2/evt/status/fmt/json`4?[ﾚﾠPￄﾪ\{"d":{"Platform":"cooja","Seq #"`4?[-ﾚﾠPￄﾀￕ:6,"Uptime (sec)":200,"Def Route`4?[MﾚﾠPￄﾽn":"fe80::206:6:6:6","RSSI (dBm)"`4?[mﾚﾠPￄﾍ:-77,"RTT (ms)":580,"Node":4,"Si`+?[ﾍﾚﾠPￄﾓNm Temp (deg C)":16.15}}`?[ﾤﾚﾤPￄ%?`4?[ﾥRG#wPￄYr2ﾴiot-2/evt/status/fmt/json`4?[ￅRG#wPￄﾭﾣ{"d":{"Platform":"cooja","Seq #"`4?[RG#wPￄﾃ:7,"Uptime (sec)":221,"Def Route`4?[RG#wPￄￛￜﾵ":"fe80::206:6:6:6","RSSI (dBm)"`4?[%RG#wPￄ:-64,"RTT (ms)":604,"Node":3,"Si`+?[ERG#wPￄﾗﾕm Temp (deg C)":17.04}}`?[\RG#{Pￄ(ﾆ`4?[ﾥjPￄￎ2ﾴiot-2/evt/status/fmt/json`4?[ￅjPￄ#
+03:45.858	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 871 ms
+03:45.883	ID:1	[DBG : mqtt-client] Publishing
+03:45.883	ID:1	[DBG : mqtt-client] Publish!
+03:46.412	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 529 ms
+03:48.475	ID:5	[DBG : mqtt-client] Publishing
+03:48.475	ID:5	[DBG : mqtt-client] Publish!
+03:49.088	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 613 ms
+03:50.849	ID:4	[DBG : mqtt-client] Publishing
+03:50.849	ID:4	[DBG : mqtt-client] Publish!
+03:51.478	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 629 ms
+04:12.650	ID:3	[DBG : mqtt-client] Publishing
+04:12.650	ID:3	[DBG : mqtt-client] Publish!
+04:13.155	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 505 ms
+04:14.987	ID:2	[DBG : mqtt-client] Publishing
+04:14.987	ID:2	[DBG : mqtt-client] Publish!
+04:15.674	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 687 ms
+04:15.883	ID:1	[DBG : mqtt-client] Publishing
+04:15.883	ID:1	[DBG : mqtt-client] Publish!
+04:16.134	ID:6	{"d":{"Platform":"cooja","Seq #"`4?[jPￄ:7,"Uptime (sec)":224,"Def Route`4?[jPￄ6":"fe80::206:6:6:6","RSSI (dBm)"`4?[%jPￄ|A:-85,"RTT (ms)":559,"Node":2,"Si`+?[EjPￄm Temp (deg C)":27.82}}`?[\jPￄﾝ`4?[ﾤxﾲTPￄﾣ2ﾴiot-2/evt/status/fmt/json`4?[ￄxﾲTPￄ({"d":{"Platform":"cooja","Seq #"`4?[xﾲTPￄﾞ:7,"Uptime (sec)":225,"Def Route`4?[xﾲTPￄ;":"fe80::206:6:6:6","RSSI (dBm)"`4?[$xﾲTPￄV[:-67,"RTT (ms)":596,"Node":1,"Si`+?[DxﾲTPￄm Temp (deg C)":35.02}}`?[[xﾲXPￄs`4?[ﾥￊﾕPￄￖ2ﾴiot-2/evt/status/fmt/json`4?[ￅￊﾕPￄ*{"d":{"Platform":"cooja","Seq #"`4?[ￊﾕPￄo:7,"Uptime (sec)":227,"Def Route`4?[ￊﾕPￄ>":"fe80::206:6:6:6","RSSI (dBm)"`4?[%ￊﾕPￄﾉ':-69,"RTT (ms)":586,"Node":5,"Si`+?[EￊﾕPￄm Temp (deg C)":28.63}}`?[\ￊﾙPￄﾥￜ`4?[ﾤﾚﾤPￄUp2ﾴiot-2/evt/status/fmt/json`4?[ￄﾚﾤPￄﾩﾡ{"d":{"Platform":"cooja","Seq #"`4?[ﾚﾤPￄﾀ:7,"Uptime (sec)":230,"Def Route`4?[ﾚﾤPￄﾼﾳ":"fe80::206:6:6:6","RSSI (dBm)"`4?[$ﾚﾤPￄￚ:-77,"RTT (ms)":604,"Node":4,"Si`+?[DﾚﾤPￄﾗﾋm Temp (deg C)":16.90}}`?[[ﾚﾨPￄ$ﾄ`4?[\RG#{PￄXﾵ2ﾴiot-2/evt/status/fmt/json`4?[|RG#{Pￄﾬ{"d":{"Platform":"cooja","Seq #"`4?[ﾜRG#{PￄﾂZ:8,"Uptime (sec)":251,"Def Route`4?[ﾼRG#{Pￄ":"fe80::206:6:6:6","RSSI (dBm)"`4?[ￜRG#{Pￄ:-64,"RTT (ms)":595,"Node":3,"Si`+?[RG#{Pￄﾒￛm Temp (deg C)":16.08}}`?[RG#Pￄ'ￋ`4?[\jPￄￎ2ﾴiot-2/evt/status/fmt/json`4?[|jPￄ"O{"d":{"Platform":"cooja","Seq #"`4?[ﾜjPￄￛￜ:8,"Uptime (sec)":254,"Def Route`4?[ﾼjPￄ5a":"fe80::206:6:6:6","RSSI (dBm)"`4?[ￜjPￄﾀﾄ:-85,"RTT (ms)":871,"Node":2,"Si`+?[jPￄ>m Temp (deg C)":26.48}}`?[jPￄﾝ1`4?[[xﾲXPￄﾣ:2ﾴiot-2/evt/status/fmt/json`4?[{xﾲXPￄm{"d":{"Platform":"cooja","Seq #"`4?[ﾛxﾲXPￄ:8,"Uptime (sec)":255,"Def Route`4?[ﾻxﾲXPￄ
+04:16.439	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 556 ms
+04:18.475	ID:5	[DBG : mqtt-client] Publishing
+04:18.475	ID:5	[DBG : mqtt-client] Publish!
+04:19.315	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 840 ms
+04:20.849	ID:4	[DBG : mqtt-client] Publishing
+04:20.849	ID:4	[DBG : mqtt-client] Publish!
+04:21.385	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 536 ms
+04:42.650	ID:3	[DBG : mqtt-client] Publishing
+04:42.650	ID:3	[DBG : mqtt-client] Publish!
+04:43.233	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 583 ms
+04:44.987	ID:2	[DBG : mqtt-client] Publishing
+04:44.987	ID:2	[DBG : mqtt-client] Publish!
+04:45.641	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 654 ms
+04:45.883	ID:1	[DBG : mqtt-client] Publishing
+04:45.883	ID:1	[DBG : mqtt-client] Publish!
+04:46.469	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 586 ms
+04:48.475	ID:5	[DBG : mqtt-client] Publishing
+04:48.475	ID:5	[DBG : mqtt-client] Publish!
+04:49.033	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 558 ms
+04:50.849	ID:4	[DBG : mqtt-client] Publishing
+04:50.849	ID:4	[DBG : mqtt-client] Publish!
+04:51.537	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 688 ms
+05:12.650	ID:3	[DBG : mqtt-client] Publishing
+05:12.650	ID:3	[DBG : mqtt-client] Publish!
+05:12.808	ID:6	ﾀ":"fe80::206:6:6:6","RSSI (dBm)"`4?[ￛxﾲXPￄRﾧ:-67,"RTT (ms)":529,"Node":1,"Si`+?[xﾲXPￄ\m Temp (deg C)":34.64}}`?[xﾲ\PￄrP`4?[\ￊﾙPￄￖ2ﾴiot-2/evt/status/fmt/json`4?[|ￊﾙPￄ*?{"d":{"Platform":"cooja","Seq #"`4?[ﾜￊﾙPￄﾰ:8,"Uptime (sec)":257,"Def Route`4?[ﾼￊﾙPￄ=Q":"fe80::206:6:6:6","RSSI (dBm)"`4?[ￜￊﾙPￄﾊs:-69,"RTT (ms)":613,"Node":5,"Si`+?[ￊﾙPￄ6m Temp (deg C)":30.23}}`?[ￊﾝPￄﾥ!`4?[[ﾚﾨPￄTﾳ2ﾴiot-2/evt/status/fmt/json`4?[{ﾚﾨPￄﾨ{"d":{"Platform":"cooja","Seq #"`4?[ﾛﾚﾨPￄW:8,"Uptime (sec)":260,"Def Route`4?[ﾻﾚﾨPￄﾻ":"fe80::206:6:6:6","RSSI (dBm)"`4?[ￛﾚﾨPￄ:-77,"RTT (ms)":629,"Node":4,"Si`+?[ﾚﾨPￄﾒￖm Temp (deg C)":18.14}}`?[ﾚﾬPￄ#`4?[RG#PￄW2ﾴiot-2/evt/status/fmt/json`4?[3RG#Pￄﾬ-{"d":{"Platform":"cooja","Seq #"`4?[SRG#Pￄﾁﾛ:9,"Uptime (sec)":281,"Def Route`4?[sRG#Pￄ?":"fe80::206:6:6:6","RSSI (dBm)"`4?[ﾓRG#Pￄj:-64,"RTT (ms)":505,"Node":3,"Si`+?[ﾳRG#Pￄﾚm Temp (deg C)":14.90}}`?[ￊRG#ﾃPￄ'`4?[jPￄￍ^2ﾴiot-2/evt/status/fmt/json`4?[3jPￄ!ﾔ{"d":{"Platform":"cooja","Seq #"`4?[SjPￄ:9,"Uptime (sec)":284,"Def Route`4?[sjPￄ4ﾦ":"fe80::206:6:6:6","RSSI (dBm)"`4?[ﾓjPￄ{:-85,"RTT (ms)":687,"Node":2,"Si`+?[ﾳjPￄﾅm Temp (deg C)":23.53}}`?[ￊjPￄﾜv`4?[xﾲ\Pￄﾢ}2ﾴiot-2/evt/status/fmt/json`4?[2xﾲ\Pￄﾲ{"d":{"Platform":"cooja","Seq #"`4?[Rxﾲ\Pￄ :9,"Uptime (sec)":285,"Def Route`4?[rxﾲ\Pￄ	ￅ":"fe80::206:6:6:6","RSSI (dBm)"`4?[ﾒxﾲ\PￄT:-67,"RTT (ms)":556,"Node":1,"Si`+?[ﾲxﾲ\Pￄﾡm Temp (deg C)":33.74}}`?[xﾲ`Pￄqﾕ`4?[ￊﾝPￄￕN2ﾴiot-2/evt/status/fmt/json`4?[3ￊﾝPￄ)ﾄ{"d":{"Platform":"cooja","Seq #"`4?[SￊﾝPￄ:9,"Uptime (sec)":287,"Def Route`4?[sￊﾝPￄ<ﾖ":"fe80::206:6:6:6","RSSI (dBm)"`4?[ﾓￊﾝPￄﾊﾵ:-69,"RTT (ms)":840,"Node":5,"Si`+?[ﾳￊﾝPￄym Temp (deg C)":32.20}}`?[ￊￊﾡPￄﾤf`4?[ﾚﾬPￄS2ﾴiot-2/evt/status/fmt/json`4?[2ﾚﾬPￄﾨ+{"d":{"Platform":"cooja","Seq #"`4?[RﾚﾬPￄ~ﾘ:9,"Uptime (sec)":290,"Def Route`4?[rﾚﾬPￄﾻ=":"fe80::206:6:6:6","RSSI (dBm)"`4?[ﾒﾚﾬPￄa:-77,"RTT (ms)":536,"Node":4,"Si`+?[ﾲﾚﾬPￄﾐm Temp (deg C)":20.65}}`?[ﾚﾰPￄ#`4?[ￊRG#ﾃPￄW:2ﾵiot-2/evt/status/fmt/json`4?[RG#ﾃPￄﾫr{"d":{"Platform":"cooja","Seq #"`4?[
+05:12.808	ID:6	RG#ﾃPￄﾚ
+05:13.160	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 510 ms
+05:14.987	ID:2	[DBG : mqtt-client] Publishing
+05:14.987	ID:2	[DBG : mqtt-client] Publish!
+05:15.187	ID:6	:10,"Uptime (sec)":311,"Def Rout`4?[*RG#ﾃPￄe":"fe80::206:6:6:6","RSSI (dBm)`4?[JRG#ﾃPￄﾬN":-64,"RTT (ms)":583,"Node":3,"S`,?[jRG#ﾃPￄﾺim Temp (deg C)":15.28}}`?[ﾂRG#ﾇPￄ&T`4?[ￊjPￄￌﾠ2ﾵiot-2/evt/status/fmt/json`4?[jPￄ {"d":{"Platform":"cooja","Seq #"`4?[
+05:15.634	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 647 ms
+05:15.883	ID:1	[DBG : mqtt-client] Publishing
+05:15.883	ID:1	[DBG : mqtt-client] Publish!
+05:16.678	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 795 ms
+05:18.475	ID:5	[DBG : mqtt-client] Publishing
+05:18.475	ID:5	[DBG : mqtt-client] Publish!
+05:18.641	ID:6	jPￄn:10,"Uptime (sec)":314,"Def Rout`4?[*jPￄUﾆe":"fe80::206:6:6:6","RSSI (dBm)`4?[JjPￄ$ﾱ":-85,"RTT (ms)":654,"Node":2,"S`,?[jjPￄK%im Temp (deg C)":22.03}}`?[ﾂjPￄﾛﾺ`4?[xﾲ`Pￄﾡ2ﾵiot-2/evt/status/fmt/json`4?[xﾲ`Pￄ{"d":{"Platform":"cooja","Seq #"`4?[	xﾲ`Pￄﾋ:10,"Uptime (sec)":315,"Def Rout`4?[)xﾲ`Pￄ*ﾥe":"fe80::206:6:6:6","RSSI (dBm)`4?[Ixﾲ`Pￄ":-67,"RTT (ms)":586,"Node":1,"S`,?[ixﾲ`PￄBim Temp (deg C)":33.24}}`?[ﾁxﾲdPￄp`4?[ￊￊﾡPￄￔﾐ2ﾵiot-2/evt/status/fmt/json`4?[ￊﾡPￄ({"d":{"Platform":"cooja","Seq #"`4?[
+05:19.334	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 859 ms
+05:20.849	ID:4	[DBG : mqtt-client] Publishing
+05:20.849	ID:4	[DBG : mqtt-client] Publish!
+05:21.451	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 602 ms
+05:42.650	ID:3	[DBG : mqtt-client] Publishing
+05:42.650	ID:3	[DBG : mqtt-client] Publish!
+05:43.309	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 659 ms
+05:44.987	ID:2	[DBG : mqtt-client] Publishing
+05:44.987	ID:2	[DBG : mqtt-client] Publish!
+05:45.213	ID:6	ￊﾡPￄ[:10,"Uptime (sec)":317,"Def Rout`4?[*ￊﾡPￄ]ve":"fe80::206:6:6:6","RSSI (dBm)`4?[JￊﾡPￄ%ﾠ":-69,"RTT (ms)":558,"Node":5,"S`,?[jￊﾡPￄJim Temp (deg C)":32.98}}`?[ﾂￊﾥPￄﾣﾪ`4?[ﾚﾰPￄS82ﾵiot-2/evt/status/fmt/json`4?[ﾚﾰPￄﾧp{"d":{"Platform":"cooja","Seq #"`4?[	ﾚﾰPￄﾕ	:10,"Uptime (sec)":320,"Def Rout`4?[)ﾚﾰPￄￜe":"fe80::206:6:6:6","RSSI (dBm)`4?[IﾚﾰPￄﾤE":-77,"RTT (ms)":688,"Node":4,"S`,?[iﾚﾰPￄￌﾹim Temp (deg C)":22.56}}`?[ﾁﾚﾴPￄ"R`4?[ﾂRG#ﾇPￄV|2ﾵiot-2/evt/status/fmt/json`4?[ﾢRG#ﾇPￄﾪﾶ{"d":{"Platform":"cooja","Seq #"`4?[ￂRG#ﾇPￄﾕN:11,"Uptime (sec)":341,"Def Rout`4?[RG#ﾇPￄce":"fe80::206:6:6:6","RSSI (dBm)`4?[RG#ﾇPￄﾲﾕ":-64,"RTT (ms)":510,"Node":3,"S`,?["RG#ﾇPￄￌim Temp (deg C)":14.72}}`?[:RG#ﾋPￄ%ﾘ`4?[ﾂjPￄￋ2ﾵiot-2/evt/status/fmt/json`4?[ﾢjPￄ {"d":{"Platform":"cooja","Seq #"`4?[ￂjPￄ
+05:45.576	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 589 ms
+05:45.883	ID:1	[DBG : mqtt-client] Publishing
+05:45.883	ID:1	[DBG : mqtt-client] Publish!
+05:46.431	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 548 ms
+05:48.475	ID:5	[DBG : mqtt-client] Publishing
+05:48.475	ID:5	[DBG : mqtt-client] Publish!
+05:49.660	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 1185 ms
+05:50.849	ID:4	[DBG : mqtt-client] Publishing
+05:50.849	ID:4	[DBG : mqtt-client] Publish!
+05:51.410	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 561 ms
+06:12.650	ID:3	[DBG : mqtt-client] Publishing
+06:12.650	ID:3	[DBG : mqtt-client] Publish!
+06:13.251	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 601 ms
+06:14.987	ID:2	[DBG : mqtt-client] Publishing
+06:14.987	ID:2	[DBG : mqtt-client] Publish!
+06:15.563	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 576 ms
+06:15.883	ID:1	[DBG : mqtt-client] Publishing
+06:15.883	ID:1	[DBG : mqtt-client] Publish!
+06:16.543	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 660 ms
+06:18.475	ID:5	[DBG : mqtt-client] Publishing
+06:18.475	ID:5	[DBG : mqtt-client] Publish!
+06:20.308	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 1833 ms
+06:20.849	ID:4	[DBG : mqtt-client] Publishing
+06:20.849	ID:4	[DBG : mqtt-client] Publish!
+06:21.462	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 613 ms
+06:42.650	ID:3	[DBG : mqtt-client] Publishing
+06:42.650	ID:3	[DBG : mqtt-client] Publish!
+06:43.290	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 640 ms
+06:44.987	ID:2	[DBG : mqtt-client] Publishing
+06:44.987	ID:2	[DBG : mqtt-client] Publish!
+06:45.862	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 875 ms
+06:45.883	ID:1	[DBG : mqtt-client] Publishing
+06:45.883	ID:1	[DBG : mqtt-client] Publish!
+06:46.509	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 626 ms
+06:48.475	ID:5	[DBG : mqtt-client] Publishing
+06:48.475	ID:5	[DBG : mqtt-client] Publish!
+06:48.980	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 505 ms
+06:50.849	ID:4	[DBG : mqtt-client] Publishing
+06:50.849	ID:4	[DBG : mqtt-client] Publish!
+06:51.437	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 588 ms
+07:12.650	ID:3	[DBG : mqtt-client] Publishing
+07:12.650	ID:3	[DBG : mqtt-client] Publish!
+07:12.896	ID:6	ﾲ:11,"Uptime (sec)":344,"Def Rout`4?[jPￄTￊe":"fe80::206:6:6:6","RSSI (dBm)`4?[jPￄ$":-85,"RTT (ms)":647,"Node":2,"S`,?["jPￄJkim Temp (deg C)":20.21}}`?[:jPￄﾚ`4?[ﾁxﾲdPￄﾡ2ﾵiot-2/evt/status/fmt/json`4?[ﾡxﾲdPￄ;{"d":{"Platform":"cooja","Seq #"`4?[xﾲdPￄￏ:11,"Uptime (sec)":345,"Def Rout`4?[xﾲdPￄ)e":"fe80::206:6:6:6","RSSI (dBm)`4?[xﾲdPￄ":-67,"RTT (ms)":795,"Node":1,"S`,?[!xﾲdPￄﾆim Temp (deg C)":31.64}}`?[9xﾲhPￄp`4?[ﾂￊﾥPￄￓￒ2ﾵiot-2/evt/status/fmt/json`4?[ﾢￊﾥPￄ({"d":{"Platform":"cooja","Seq #"`4?[ￂￊﾥPￄﾟ:11,"Uptime (sec)":347,"Def Rout`4?[ￊﾥPￄ\ﾺe":"fe80::206:6:6:6","RSSI (dBm)`4?[ￊﾥPￄ$":-69,"RTT (ms)":859,"Node":5,"S`,?["ￊﾥPￄOVim Temp (deg C)":34.15}}`?[:ￊﾩPￄﾢ`4?[ﾁﾚﾴPￄRz2ﾵiot-2/evt/status/fmt/json`4?[ﾡﾚﾴPￄﾦﾴ{"d":{"Platform":"cooja","Seq #"`4?[ﾚﾴPￄﾐM:11,"Uptime (sec)":350,"Def Rout`4?[ﾚﾴPￄￛae":"fe80::206:6:6:6","RSSI (dBm)`4?[ﾚﾴPￄﾫﾏ":-77,"RTT (ms)":602,"Node":4,"S`,?[!ﾚﾴPￄim Temp (deg C)":24.55}}`?[9ﾚﾸPￄ!ﾖ`4?[:RG#ﾋPￄUﾾ2ﾵiot-2/evt/status/fmt/json`4?[ZRG#ﾋPￄﾩ{"d":{"Platform":"cooja","Seq #"`4?[zRG#ﾋPￄﾐﾒ:12,"Uptime (sec)":371,"Def Rout`4?[ﾚRG#ﾋPￄﾧe":"fe80::206:6:6:6","RSSI (dBm)`4?[ﾺRG#ﾋPￄﾭￏ":-64,"RTT (ms)":659,"Node":3,"S`,?[ￚRG#ﾋPￄIim Temp (deg C)":15.81}}`?[RG#ﾏPￄ$ￜ`4?[:jPￄￋ$2ﾵiot-2/evt/status/fmt/json`4?[ZjPￄa{"d":{"Platform":"cooja","Seq #"`4?[zjPￄ:12,"Uptime (sec)":374,"Def Rout`4?[ﾚjPￄTe":"fe80::206:6:6:6","RSSI (dBm)`4?[ﾺjPￄ 5":-85,"RTT (ms)":589,"Node":2,"S`,?[ￚjPￄCﾪim Temp (deg C)":18.07}}`?[j	PￄﾚB`4?[9xﾲhPￄﾠC2ﾵiot-2/evt/status/fmt/json`4?[YxﾲhPￄ{"d":{"Platform":"cooja","Seq #"`4?[yxﾲhPￄￛ:12,"Uptime (sec)":375,"Def Rout`4?[ﾙxﾲhPￄ)-e":"fe80::206:6:6:6","RSSI (dBm)`4?[ﾹxﾲhPￄV":-67,"RTT (ms)":548,"Node":1,"S`,?[xﾲhPￄￆim Temp (deg C)":30.18}}`?[xﾲlPￄoa`4?[:ￊﾩPￄￓ2ﾶiot-2/evt/status/fmt/json`4?[ZￊﾩPￄ'Q{"d":{"Platform":"cooja","Seq #"`4?[zￊﾩPￄ:12,"Uptime (sec)":377,"Def Rout`4?[ﾚￊﾩPￄ[e":"fe80::206:6:6:6","RSSI (dBm)`4?[ﾺￊﾩPￄﾃ":-69,"RTT (ms)":1185,"Node":5,"`-?[ￚￊﾩPￄﾸￗSim Temp (deg C)":35.27}}`?[ￊﾭPￄﾢ1`4?[9ﾚﾸPￄQﾼ2ﾵiot-2/evt/status/fmt/json`4?[YﾚﾸPￄﾥ{"d":{"Platform":"cooja","Seq #"`4?[yﾚﾸPￄﾋﾑ:12,"Uptime (sec)":380,"Def Rout`4?[ﾙﾚﾸPￄￚﾥe":"fe80::206:6:6:6","RSSI (dBm)`4?[ﾹﾚﾸPￄﾤￕ":-77,"RTT (ms)":561,"Node":4,"S`,?[ﾚﾸPￄￋDim Temp (deg C)":26.13}}`?[ﾚﾼPￄ ￚ`4?[RG#ﾏPￄU2ﾵiot-2/evt/status/fmt/json`4?[	RG#ﾏPￄﾩ>{"d":{"Platform":"cooja","Seq #"`4?[	2RG#ﾏPￄﾕￕ:13,"Uptime (sec)":401,"Def Rout`4?[	RRG#ﾏPￄe":"fe80::206:6:6:6","RSSI (dBm)`4?[	rRG#ﾏPￄﾲ":-64,"RTT (ms)":601,"Node":3,"S`,?[	ﾒRG#ﾏPￄﾎim Temp (deg C)":16.70}}`?[	ﾪRG#ﾓPￄ$ `4?[j	Pￄￊf2ﾵiot-2/evt/status/fmt/json`4?[	j	Pￄﾥ{"d":{"Platform":"cooja","Seq #"`4?[	2j	Pￄ9:13,"Uptime (sec)":404,"Def Rout`4?[	Rj	PￄSRe":"fe80::206:6:6:6","RSSI (dBm)`4?[	rj	Pￄ |":-85,"RTT (ms)":576,"Node":2,"S`,?[	ﾒj	Pￄ?im Temp (deg C)":16.51}}`?[	ﾪjPￄﾙﾆ`4?[xﾲlPￄﾟﾅ2ﾵiot-2/evt/status/fmt/json`4?[	xﾲlPￄￃ{"d":{"Platform":"cooja","Seq #"`4?[	1xﾲlPￄV:13,"Uptime (sec)":405,"Def Rout`4?[	QxﾲlPￄ(qe":"fe80::206:6:6:6","RSSI (dBm)`4?[	qxﾲlPￄﾡ":-67,"RTT (ms)":660,"Node":1,"S`,?[	ﾑxﾲlPￄim Temp (deg C)":28.53}}`?[	ﾩxﾲpPￄnﾥ`4?[ￊﾭPￄￒT2ﾶiot-2/evt/status/fmt/json`4?[	ￊﾭPￄ&ﾔ{"d":{"Platform":"cooja","Seq #"`4?[	3ￊﾭPￄ%:13,"Uptime (sec)":407,"Def Rout`4?[	SￊﾭPￄ[Ae":"fe80::206:6:6:6","RSSI (dBm)`4?[	sￊﾭPￄￋ":-69,"RTT (ms)":1833,"Node":5,"`-?[	ﾓￊﾭPￄﾽSim Temp (deg C)":35.02}}`?[	ﾬￊﾱPￄﾡt`4?[ﾚﾼPￄP2ﾵiot-2/evt/status/fmt/json`4?[	ﾚﾼPￄﾥ<{"d":{"Platform":"cooja","Seq #"`4?[	1ﾚﾼPￄﾐￔ:13,"Uptime (sec)":410,"Def Rout`4?[	QﾚﾼPￄe":"fe80::206:6:6:6","RSSI (dBm)`4?[	qﾚﾼPￄﾩ":-77,"RTT (ms)":613,"Node":4,"S`,?[	ﾑﾚﾼPￄﾉim Temp (deg C)":28.02}}`?[	ﾩﾚￛￜPￄ `4?[	ﾪRG#ﾓPￄTB2ﾵiot-2/evt/status/fmt/json`4?[	ￊRG#ﾓPￄﾨﾂ{"d":{"Platform":"cooja","Seq #"`4?[	RG#ﾓPￄﾑ:14,"Uptime (sec)":431,"Def Rout`4?[
+07:12.896	ID:6	
+07:12.952	ID:6	RG#ﾓPￄ/e":"fe80::206:6:6:6","RSSI (dBm)`4?[
+07:13.027	ID:6	*RG#ﾓPￄﾭ`":-64,"RTT (ms)":640,"Node":3,"S`,?[
+07:13.149	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 499 ms
+07:13.190	ID:6	JRG#ﾓPￄￅￎim Temp (deg C)":17.84}}`?[
+07:14.987	ID:2	[DBG : mqtt-client] Publishing
+07:14.987	ID:2	[DBG : mqtt-client] Publish!
+07:15.194	ID:6	bRG#ﾗPￄ#d`4?[	ﾪjPￄﾨ2ﾵiot-2/evt/status/fmt/json`4?[	ￊjPￄ{"d":{"Platform":"cooja","Seq #"`4?[	jPￄ}:14,"Uptime (sec)":434,"Def Rout`4?[
+07:15.194	ID:6	
+07:15.310	ID:6	jPￄRﾖe":"fe80::206:6:6:6","RSSI (dBm)`4?[
+07:15.415	ID:6	*jPￄﾾ":-85,"RTT (ms)":875,"Node":2,"S`,?[
+07:15.883	ID:1	[DBG : mqtt-client] Publishing
+07:15.883	ID:1	[DBG : mqtt-client] Publish!
+07:16.192	ID:6	JjPￄ@8im Temp (deg C)":15.51}}`4?[	ﾩxﾲpPￄﾞￇ2ﾵiot-2/evt/status/fmt/json`4?[	xﾲpPￄ{"d":{"Platform":"cooja","Seq #"`4?[	xﾲpPￄￛﾚ:14,"Uptime (sec)":435,"Def Rout`4?[
+07:16.209	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 1222 ms
+07:16.226	ID:6		xﾲpPￄ'ﾵe":"fe80::206:6:6:6","RSSI (dBm)`?[
+07:16.259	ID:6	bjPￄﾘￊ`4?[
+07:16.347	ID:6	)xﾲpPￄ":-67,"RTT (ms)":626,"Node":1,"S`,?[
+07:16.467	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 584 ms
+07:16.499	ID:6	IxﾲpPￄNim Temp (deg C)":25.89}}`?[
+07:18.475	ID:5	[DBG : mqtt-client] Publishing
+07:18.475	ID:5	[DBG : mqtt-client] Publish!
+07:18.777	ID:6	axﾲtPￄm`4?[	ﾬￊﾱPￄﾖ2ﾵiot-2/evt/status/fmt/json`4?[	ￌￊﾱPￄ%ￗ{"d":{"Platform":"cooja","Seq #"`4?[	ￊﾱPￄh:14,"Uptime (sec)":437,"Def Rout`4?[
+07:18.855	ID:6	ￊﾱPￄZﾄe":"fe80::206:6:6:6","RSSI (dBm)`4?[
+07:18.923	ID:6	,ￊﾱPￄ'ﾱ":-69,"RTT (ms)":505,"Node":5,"S`,?[
+07:19.016	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 541 ms
+07:19.027	ID:6	LￊﾱPￄF$im Temp (deg C)":34.81}}`?[
+07:20.849	ID:4	[DBG : mqtt-client] Publishing
+07:20.849	ID:4	[DBG : mqtt-client] Publish!
+07:21.164	ID:6	dￊﾵPￄﾠﾸ`4?[	ﾩﾚￛￜPￄP@2ﾵiot-2/evt/status/fmt/json`4?[	ﾚￛￜPￄﾤﾀ{"d":{"Platform":"cooja","Seq #"`4?[	ﾚￛￜPￄﾌ:14,"Uptime (sec)":440,"Def Rout`4?[
+07:21.234	ID:6		ﾚￛￜPￄ-e":"fe80::206:6:6:6","RSSI (dBm)`4?[
+07:21.312	ID:6	)ﾚￛￜPￄﾡV":-77,"RTT (ms)":588,"Node":4,"S`,?[
+07:21.431	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 582 ms
+07:21.451	ID:6	IﾚￛￜPￄﾾￋim Temp (deg C)":29.94}}`?[
+07:42.650	ID:3	[DBG : mqtt-client] Publishing
+07:42.650	ID:3	[DBG : mqtt-client] Publish!
+07:42.664	ID:6	aﾚￄPￄb`4?[
+07:42.763	ID:6	bRG#ﾗPￄSﾄ2ﾵiot-2/evt/status/fmt/json!`4?[
+07:42.833	ID:6	ﾂRG#ﾗPￄﾧￆ{"d":{"Platform":"cooja","Seq #"`4?[
+07:42.902	ID:6	ﾢRG#ﾗPￄﾌ]:15,"Uptime (sec)":461,"Def Rout`4?[
+07:42.983	ID:6	ￂRG#ﾗPￄￜse":"fe80::206:6:6:6","RSSI (dBm)`4?[
+07:43.146	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 496 ms
+07:44.987	ID:2	[DBG : mqtt-client] Publishing
+07:44.987	ID:2	[DBG : mqtt-client] Publish!
+07:45.020	ID:6	RG#ﾗPￄﾧﾝ":-64,"RTT (ms)":499,"Node":3,"S`,?[RG#ﾗPￄￂim Temp (deg C)":19.94}}`?[RG#ﾛPￄ"ﾨ`4?[
+07:45.101	ID:6	bjPￄ2ﾶiot-2/evt/status/fmt/json!`4?[
+07:45.185	ID:6	ﾂjPￄ-{"d":{"Platform":"cooja","Seq #"`4?[
+07:45.254	ID:6	ﾢjPￄ:15,"Uptime (sec)":464,"Def Rout`4?[
+07:45.337	ID:6	ￂjPￄQￚe":"fe80::206:6:6:6","RSSI (dBm)`4?[
+07:45.593	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 606 ms
+07:45.883	ID:1	[DBG : mqtt-client] Publishing
+07:45.883	ID:1	[DBG : mqtt-client] Publish!
+07:45.898	ID:6	jPￄf":-85,"RTT (ms)":1222,"Node":2,"`-?[jPￄﾲﾲSim Temp (deg C)":15.35}}`?[jPￄﾘ`4?[
+07:46.010	ID:6	axﾲtPￄﾞ	2ﾵiot-2/evt/status/fmt/json!`4?[
+07:46.075	ID:6	ﾁxﾲtPￄK{"d":{"Platform":"cooja","Seq #"`4?[
+07:46.201	ID:6	ﾡxﾲtPￄￖ:15,"Uptime (sec)":465,"Def Rout`4?[
+07:46.370	ID:6	xﾲtPￄ&e":"fe80::206:6:6:6","RSSI (dBm)`4?[
+07:46.902	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 1019 ms
+07:48.475	ID:5	[DBG : mqtt-client] Publishing
+07:48.475	ID:5	[DBG : mqtt-client] Publish!
+07:48.490	ID:6	xﾲtPￄ&":-67,"RTT (ms)":584,"Node":1,"S`,?[xﾲtPￄﾗim Temp (deg C)":23.94}}`?[xﾲxPￄm-`4?[
+07:48.600	ID:6	dￊﾵPￄ2ﾵiot-2/evt/status/fmt/json!`4?[
+07:48.642	ID:6	ﾄￊﾵPￄ%{"d":{"Platform":"cooja","Seq #"`4?[
+07:48.735	ID:6	ﾤￊﾵPￄ	ﾬ:15,"Uptime (sec)":467,"Def Rout`4?[
+07:48.816	ID:6	ￄￊﾵPￄYe":"fe80::206:6:6:6","RSSI (dBm)`4?[
+07:48.967	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 492 ms
+07:50.849	ID:4	[DBG : mqtt-client] Publishing
+07:50.849	ID:4	[DBG : mqtt-client] Publish!
+07:50.878	ID:6	ￊﾵPￄ"":-69,"RTT (ms)":541,"Node":5,"S`,?[ￊﾵPￄE`im Temp (deg C)":33.99}}`?[ￊﾹPￄﾟ`4?[
+07:50.989	ID:6	aﾚￄPￄOﾂ2ﾵiot-2/evt/status/fmt/json!`4?[
+07:51.039	ID:6	ﾁﾚￄPￄﾣￄ{"d":{"Platform":"cooja","Seq #"`4?[
+07:51.124	ID:6	ﾡﾚￄPￄﾇ\:15,"Uptime (sec)":470,"Def Rout`4?[
+07:51.236	ID:6	ﾚￄPￄqe":"fe80::206:6:6:6","RSSI (dBm)`4?[
+07:51.443	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 594 ms
+08:12.650	ID:3	[DBG : mqtt-client] Publishing
+08:12.650	ID:3	[DBG : mqtt-client] Publish!
+08:12.809	ID:6	ﾚￄPￄﾠﾠ":-77,"RTT (ms)":582,"Node":4,"S`,?[ﾚￄPￄￊim Temp (deg C)":31.57}}`?[ﾚPￄﾦ`4?[RG#ﾛPￄRￆ2ﾵiot-2/evt/status/fmt/json#`4?[:RG#ﾛPￄﾧ
+08:13.217	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 567 ms
+08:14.987	ID:2	[DBG : mqtt-client] Publishing
+08:14.987	ID:2	[DBG : mqtt-client] Publish!
+08:15.883	ID:1	[DBG : mqtt-client] Publishing
+08:15.883	ID:1	[DBG : mqtt-client] Publish!
+08:15.948	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 961 ms
+08:16.541	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 658 ms
+08:18.475	ID:5	[DBG : mqtt-client] Publishing
+08:18.475	ID:5	[DBG : mqtt-client] Publish!
+08:19.324	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 849 ms
+08:20.849	ID:4	[DBG : mqtt-client] Publishing
+08:20.849	ID:4	[DBG : mqtt-client] Publish!
+08:21.471	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 622 ms
+08:42.650	ID:3	[DBG : mqtt-client] Publishing
+08:42.650	ID:3	[DBG : mqtt-client] Publish!
+08:43.232	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 582 ms
+08:44.987	ID:2	[DBG : mqtt-client] Publishing
+08:44.987	ID:2	[DBG : mqtt-client] Publish!
+08:45.883	ID:1	[DBG : mqtt-client] Publishing
+08:45.883	ID:1	[DBG : mqtt-client] Publish!
+08:46.290	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 1303 ms
+08:46.451	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 568 ms
+08:48.475	ID:5	[DBG : mqtt-client] Publishing
+08:48.475	ID:5	[DBG : mqtt-client] Publish!
+08:48.638	ID:6	{"d":{"Platform":"cooja","Seq #"`4?[ZRG#ﾛPￄﾇﾡ:16,"Uptime (sec)":491,"Def Rout`4?[zRG#ﾛPￄￛﾷe":"fe80::206:6:6:6","RSSI (dBm)`4?[ﾚRG#ﾛPￄﾦ":-64,"RTT (ms)":496,"Node":3,"S`,?[ﾺRG#ﾛPￄSim Temp (deg C)":21.96}}`?[ￒRG#ﾟPￄ!`4?[jPￄ+2ﾵiot-2/evt/status/fmt/json#`4?[;jPￄp{"d":{"Platform":"cooja","Seq #"`4?[[jPￄ:16,"Uptime (sec)":494,"Def Rout`4?[{jPￄQe":"fe80::206:6:6:6","RSSI (dBm)`4?[ﾛjPￄ%F":-85,"RTT (ms)":606,"Node":2,"S`,?[ﾻjPￄ?ﾾim Temp (deg C)":15.42}}`4?[xﾲxPￄﾝJ2ﾶiot-2/evt/status/fmt/json#`?[ￓjPￄﾗQ`4?[9xﾲxPￄﾏ{"d":{"Platform":"cooja","Seq #"`4?[YxﾲxPￄￒ":16,"Uptime (sec)":495,"Def Rout`4?[yxﾲxPￄ&=e":"fe80::206:6:6:6","RSSI (dBm)`4?[ﾙxﾲxPￄﾷￍ":-67,"RTT (ms)":1019,"Node":1,"`-?[ﾹxﾲxPￄﾅSim Temp (deg C)":22.36}}`?[ￒxﾲ|Pￄlp`4?[ￊﾹPￄ2ﾵiot-2/evt/status/fmt/json#`4?[<ￊﾹPￄ$_{"d":{"Platform":"cooja","Seq #"`4?[\ￊﾹPￄ:16,"Uptime (sec)":497,"Def Rout`4?[|ￊﾹPￄYe":"fe80::206:6:6:6","RSSI (dBm)`4?[ﾜￊﾹPￄ=":-69,"RTT (ms)":492,"Node":5,"S`,?[ﾼￊﾹPￄGﾧim Temp (deg C)":32.76}}`?[ￔￊﾽPￄﾟ@`4?[ﾚPￄNￄ2ﾵiot-2/evt/status/fmt/json#`4?[9ﾚPￄﾣ{"d":{"Platform":"cooja","Seq #"`4?[YﾚPￄﾌﾟ:16,"Uptime (sec)":500,"Def Rout`4?[yﾚPￄￗﾵe":"fe80::206:6:6:6","RSSI (dBm)`4?[ﾙﾚPￄﾞ":-77,"RTT (ms)":594,"Node":4,"S`,?[ﾹﾚPￄRim Temp (deg C)":33.34}}`?[ﾚￌPￄ`4?[ￒRG#ﾟPￄR2ﾵiot-2/evt/status/fmt/json%`4?[RG#ﾟPￄﾦN{"d":{"Platform":"cooja","Seq #"`4?[RG#ﾟPￄﾌ:17,"Uptime (sec)":521,"Def Rout`4?[2RG#ﾟPￄￚe":"fe80::206:6:6:6","RSSI (dBm)`4?[RRG#ﾟPￄﾩ&":-64,"RTT (ms)":567,"Node":3,"S`,?[rRG#ﾟPￄﾙim Temp (deg C)":23.64}}`?[ﾊRG#ﾣPￄ!0`4?[ￓjPￄￇm2ﾵiot-2/evt/status/fmt/json%`4?[jPￄﾴ{"d":{"Platform":"cooja","Seq #"`4?[jPￄG:17,"Uptime (sec)":524,"Def Rout`4?[3jPￄPae":"fe80::206:6:6:6","RSSI (dBm)`4?[SjPￄﾌ":-85,"RTT (ms)":961,"Node":2,"S`,?[sjPￄ;im Temp (deg C)":14.87}}`4?[ￒxﾲ|Pￄﾜﾌ2ﾵiot-2/evt/status/fmt/json%`4?[xﾲ|Pￄￒ{"d":{"Platform":"cooja","Seq #"`4?[xﾲ|Pￄￗd:17,"Uptime (sec)":525,"Def Rout`4?[2xﾲ|Pￄ%ﾀe":"fe80::206:6:6:6","RSSI (dBm)`4?[Rxﾲ|Pￄﾨ":-67,"RTT (ms)":658,"Node":1,"S`?[ﾋjPￄﾖﾕ`,?[rxﾲ|Pￄim Temp (deg C)":20.23}}`?[ﾊxﾲﾀPￄkﾴ`4?[ￔￊﾽPￄￏ\2ﾵiot-2/evt/status/fmt/json%`4?[ￊﾽPￄ#ﾣ{"d":{"Platform":"cooja","Seq #"`4?[ￊﾽPￄ
+08:49.026	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 551 ms
+08:50.849	ID:4	[DBG : mqtt-client] Publishing
+08:50.849	ID:4	[DBG : mqtt-client] Publish!
+08:51.513	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 664 ms
+09:12.650	ID:3	[DBG : mqtt-client] Publishing
+09:12.650	ID:3	[DBG : mqtt-client] Publish!
+09:12.954	ID:6	3:17,"Uptime (sec)":527,"Def Rout`4?[4ￊﾽPￄXPe":"fe80::206:6:6:6","RSSI (dBm)`4?[TￊﾽPￄ!v":-69,"RTT (ms)":849,"Node":5,"S`,?[tￊﾽPￄMim Temp (deg C)":31.15}}`?[ﾌￊPￄﾞﾄ`4?[ﾚￌPￄN2ﾵiot-2/evt/status/fmt/json%`4?[ﾚￌPￄﾢL{"d":{"Platform":"cooja","Seq #"`4?[ﾚￌPￄﾇ:17,"Uptime (sec)":530,"Def Rout`4?[1ﾚￌPￄￖe":"fe80::206:6:6:6","RSSI (dBm)`4?[QﾚￌPￄﾥ'":-77,"RTT (ms)":622,"Node":4,"S`,?[qﾚￌPￄￃﾗim Temp (deg C)":33.83}}`?[ﾉﾚPￄ.`4?[ﾊRG#ﾣPￄQJ2ﾵiot-2/evt/status/fmt/json'`4?[ﾪRG#ﾣPￄﾥﾒ{"d":{"Platform":"cooja","Seq #"`4?[ￊRG#ﾣPￄﾈ(:18,"Uptime (sec)":551,"Def Rout`4?[RG#ﾣPￄￚ?e":"fe80::206:6:6:6","RSSI (dBm)`4?[
+09:13.203	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 553 ms
+09:14.987	ID:2	[DBG : mqtt-client] Publishing
+09:14.987	ID:2	[DBG : mqtt-client] Publish!
+09:15.553	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 566 ms
+09:15.883	ID:1	[DBG : mqtt-client] Publishing
+09:15.883	ID:1	[DBG : mqtt-client] Publish!
+09:16.283	ID:6	RG#ﾣPￄﾦo":-64,"RTT (ms)":582,"Node":3,"S`,?[*RG#ﾣPￄￆￛim Temp (deg C)":25.66}}`?[BRG#ﾧPￄ t`4?[ﾋjPￄￆﾮ2ﾶiot-2/evt/status/fmt/json'`4?[ﾫjPￄ{"d":{"Platform":"cooja","Seq #"`4?[ￋjPￄﾊ:18,"Uptime (sec)":554,"Def Rout`4?[jPￄOﾥe":"fe80::206:6:6:6","RSSI (dBm)`4?[jPￄ3":-85,"RTT (ms)":1303,"Node":2,"`-?[+jPￄﾮ}Sim Temp (deg C)":16.27}}`?[Dj!Pￄﾕ`4?[ﾊxﾲﾀPￄﾛￎ2ﾵiot-2/evt/status/fmt/json'`4?[ﾪxﾲﾀPￄ{"d":{"Platform":"cooja","Seq #"`4?[ￊxﾲﾀPￄￒﾨ:18,"Uptime (sec)":555,"Def Rout`4?[xﾲﾀPￄ$ￄe":"fe80::206:6:6:6","RSSI (dBm)`4?[
+09:16.522	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 639 ms
+09:18.475	ID:5	[DBG : mqtt-client] Publishing
+09:18.475	ID:5	[DBG : mqtt-client] Publish!
+09:18.983	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 508 ms
+09:20.849	ID:4	[DBG : mqtt-client] Publishing
+09:20.849	ID:4	[DBG : mqtt-client] Publish!
+09:21.775	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 926 ms
+09:42.650	ID:3	[DBG : mqtt-client] Publishing
+09:42.650	ID:3	[DBG : mqtt-client] Publish!
+09:43.183	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 533 ms
+09:44.987	ID:2	[DBG : mqtt-client] Publishing
+09:44.987	ID:2	[DBG : mqtt-client] Publish!
+09:45.535	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 548 ms
+09:45.883	ID:1	[DBG : mqtt-client] Publishing
+09:45.883	ID:1	[DBG : mqtt-client] Publish!
+09:46.472	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 589 ms
+09:48.475	ID:5	[DBG : mqtt-client] Publishing
+09:48.475	ID:5	[DBG : mqtt-client] Publish!
+09:49.072	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 597 ms
+09:50.849	ID:4	[DBG : mqtt-client] Publishing
+09:50.849	ID:4	[DBG : mqtt-client] Publish!
+09:52.046	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 1197 ms
+10:12.650	ID:3	[DBG : mqtt-client] Publishing
+10:12.650	ID:3	[DBG : mqtt-client] Publish!
+10:13.267	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 617 ms
+10:14.987	ID:2	[DBG : mqtt-client] Publishing
+10:14.987	ID:2	[DBG : mqtt-client] Publish!
+10:15.511	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 524 ms
+10:15.883	ID:1	[DBG : mqtt-client] Publishing
+10:15.883	ID:1	[DBG : mqtt-client] Publish!
+10:16.382	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 499 ms
+10:18.475	ID:5	[DBG : mqtt-client] Publishing
+10:18.475	ID:5	[DBG : mqtt-client] Publish!
+10:19.092	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 617 ms
+10:20.849	ID:4	[DBG : mqtt-client] Publishing
+10:20.849	ID:4	[DBG : mqtt-client] Publish!
+10:21.459	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 610 ms
+10:42.650	ID:3	[DBG : mqtt-client] Publishing
+10:42.650	ID:3	[DBG : mqtt-client] Publish!
+10:43.167	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 517 ms
+10:44.987	ID:2	[DBG : mqtt-client] Publishing
+10:44.987	ID:2	[DBG : mqtt-client] Publish!
+10:45.621	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 634 ms
+10:45.883	ID:1	[DBG : mqtt-client] Publishing
+10:45.883	ID:1	[DBG : mqtt-client] Publish!
+10:46.479	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 596 ms
+10:48.475	ID:5	[DBG : mqtt-client] Publishing
+10:48.475	ID:5	[DBG : mqtt-client] Publish!
+10:48.998	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 523 ms
+10:50.849	ID:4	[DBG : mqtt-client] Publishing
+10:50.849	ID:4	[DBG : mqtt-client] Publish!
+10:51.390	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 541 ms
+11:12.650	ID:3	[DBG : mqtt-client] Publishing
+11:12.650	ID:3	[DBG : mqtt-client] Publish!
+11:13.089	ID:6	xﾲﾀPￄ":-67,"RTT (ms)":568,"Node":1,"S`,?[*xﾲﾀPￄbim Temp (deg C)":18.75}}`?[BxﾲﾄPￄj`4?[ﾌￊPￄￎﾞ2ﾵiot-2/evt/status/fmt/json'`4?[ﾬￊPￄ"{"d":{"Platform":"cooja","Seq #"`4?[ￌￊPￄw:18,"Uptime (sec)":557,"Def Rout`4?[ￊPￄWﾔe":"fe80::206:6:6:6","RSSI (dBm)`4?[ￊPￄￅ":-69,"RTT (ms)":551,"Node":5,"S`,?[,ￊPￄO3im Temp (deg C)":30.02}}`?[DￊￅPￄﾝ`4?[ﾉﾚPￄMH2ﾵiot-2/evt/status/fmt/json'`4?[ﾩﾚPￄﾡﾐ{"d":{"Platform":"cooja","Seq #"`4?[ﾚPￄﾃ':18,"Uptime (sec)":560,"Def Rout`4?[ﾚPￄￖ=e":"fe80::206:6:6:6","RSSI (dBm)`4?[	ﾚPￄﾠi":-77,"RTT (ms)":664,"Node":4,"S`,?[)ﾚPￄￛim Temp (deg C)":34.83}}`?[AﾚￔPￄr`4?[BRG#ﾧPￄPﾌ2ﾵiot-2/evt/status/fmt/json)`4?[bRG#ﾧPￄﾤￖ{"d":{"Platform":"cooja","Seq #"`4?[ﾂRG#ﾧPￄﾃl:19,"Uptime (sec)":581,"Def Rout`4?[ﾢRG#ﾧPￄﾃe":"fe80::206:6:6:6","RSSI (dBm)`4?[ￂRG#ﾧPￄﾨﾲ":-64,"RTT (ms)":553,"Node":3,"S`,?[RG#ﾧPￄￅ#im Temp (deg C)":27.52}}`?[RG#ﾫPￄﾸ`4?[Dj!Pￄￅ2ﾵiot-2/evt/status/fmt/json)`4?[dj!Pￄ;{"d":{"Platform":"cooja","Seq #"`4?[ﾄj!Pￄￍ:19,"Uptime (sec)":584,"Def Rout`4?[ﾤj!PￄNe":"fe80::206:6:6:6","RSSI (dBm)`4?[ￄj!Pￄ":-85,"RTT (ms)":566,"Node":2,"S`,?[j!Pￄ9ﾇim Temp (deg C)":16.74}}`?[j%Pￄﾕ`4?[BxﾲﾄPￄﾛ2ﾵiot-2/evt/status/fmt/json)`4?[bxﾲﾄPￄZ{"d":{"Platform":"cooja","Seq #"`4?[ﾂxﾲﾄPￄￍ:19,"Uptime (sec)":585,"Def Rout`4?[ﾢxﾲﾄPￄ$e":"fe80::206:6:6:6","RSSI (dBm)`4?[ￂxﾲﾄPￄ/":-67,"RTT (ms)":639,"Node":1,"S`,?[xﾲﾄPￄﾩim Temp (deg C)":16.72}}`?[xﾲﾈPￄj<`4?[DￊￅPￄￍ2ﾵiot-2/evt/status/fmt/json)`4?[dￊￅPￄ"+{"d":{"Platform":"cooja","Seq #"`4?[ﾄￊￅPￄﾻ:19,"Uptime (sec)":587,"Def Rout`4?[ﾤￊￅPￄVe":"fe80::206:6:6:6","RSSI (dBm)`4?[ￄￊￅPￄ$":-69,"RTT (ms)":508,"Node":5,"S`,?[ￊￅPￄCsim Temp (deg C)":28.37}}`?[ￊPￄﾝ`4?[AﾚￔPￄLﾊ2ﾵiot-2/evt/status/fmt/json)`4?[aﾚￔPￄﾠￔ{"d":{"Platform":"cooja","Seq #"`4?[ﾁﾚￔPￄ~k:19,"Uptime (sec)":590,"Def Rout`4?[ﾡﾚￔPￄￕﾁe":"fe80::206:6:6:6","RSSI (dBm)`4?[ﾚￔPￄﾣﾨ":-77,"RTT (ms)":926,"Node":4,"S`,?[ﾚￔPￄￃ"im Temp (deg C)":34.60}}`?[ﾚPￄﾶ`4?[RG#ﾫPￄOￎ2ﾵiot-2/evt/status/fmt/json+`4?[RG#ﾫPￄﾤ{"d":{"Platform":"cooja","Seq #"`4?[:RG#ﾫPￄﾒﾮ:20,"Uptime (sec)":611,"Def Rout`4?[ZRG#ﾫPￄￇe":"fe80::206:6:6:6","RSSI (dBm)`4?[zRG#ﾫPￄﾩ":-64,"RTT (ms)":533,"Node":3,"S`,?[ﾚRG#ﾫPￄￏaim Temp (deg C)":30.17}}`?[ﾲRG#ﾯPￄ`4?[j%Pￄￅ22ﾵiot-2/evt/status/fmt/json+`4?[j%Pￄ{"d":{"Platform":"cooja","Seq #"`4?[<j%Pￄ:20,"Uptime (sec)":614,"Def Rout`4?[\j%PￄN,e":"fe80::206:6:6:6","RSSI (dBm)`4?[|j%PￄT":-85,"RTT (ms)":548,"Node":2,"S`,?[ﾜj%Pￄ<ￆim Temp (deg C)":18.19}}`?[ﾴj)Pￄﾔ``4?[xﾲﾈPￄﾚR2ﾵiot-2/evt/status/fmt/json+`4?[xﾲﾈPￄﾞ{"d":{"Platform":"cooja","Seq #"`4?[:xﾲﾈPￄ.:20,"Uptime (sec)":615,"Def Rout`4?[ZxﾲﾈPￄ#Le":"fe80::206:6:6:6","RSSI (dBm)`4?[zxﾲﾈPￄt":-67,"RTT (ms)":589,"Node":1,"S`,?[ﾚxﾲﾈPￄim Temp (deg C)":15.54}}`?[ﾲxﾲﾌPￄiﾀ`4?[ￊPￄￍ"2ﾵiot-2/evt/status/fmt/json+`4?[ￊPￄ!o{"d":{"Platform":"cooja","Seq #"`4?[<ￊPￄ:20,"Uptime (sec)":617,"Def Rout`4?[\ￊPￄVe":"fe80::206:6:6:6","RSSI (dBm)`4?[|ￊPￄG":-69,"RTT (ms)":597,"Node":5,"S`,?[ﾜￊPￄAﾺim Temp (deg C)":25.74}}`?[ﾴￊￍPￄﾜP`4?[ﾚPￄKￋ2ﾶiot-2/evt/status/fmt/json+`4?[ﾚPￄﾠ{"d":{"Platform":"cooja","Seq #"`4?[9ﾚPￄﾍﾭ:20,"Uptime (sec)":620,"Def Rout`4?[YﾚPￄￔￅe":"fe80::206:6:6:6","RSSI (dBm)`4?[yﾚPￄgJ":-77,"RTT (ms)":1197,"Node":4,"`-?[ﾙﾚPￄ6ﾞSim Temp (deg C)":34.42}}`?[ﾲﾚￜPￄ`4?[ﾲRG#ﾯPￄO2ﾵiot-2/evt/status/fmt/json-`4?[ￒRG#ﾯPￄﾣ^{"d":{"Platform":"cooja","Seq #"`4?[RG#ﾯPￄﾍ:21,"Uptime (sec)":641,"Def Rout`4?[RG#ﾯPￄe":"fe80::206:6:6:6","RSSI (dBm)`4?[2RG#ﾯPￄﾫ5":-64,"RTT (ms)":617,"Node":3,"S`,?[RRG#ﾯPￄﾫim Temp (deg C)":31.61}}`?[jRG#ﾳPￄ@`4?[ﾴj)Pￄￄt2ﾵiot-2/evt/status/fmt/json-`4?[ￔj)Pￄￃ{"d":{"Platform":"cooja","Seq #"`4?[j)PￄT:21,"Uptime (sec)":644,"Def Rout`4?[j)PￄMpe":"fe80::206:6:6:6","RSSI (dBm)`4?[4j)Pￄﾜ":-85,"RTT (ms)":524,"Node":2,"S`,?[Tj)PￄBim Temp (deg C)":20.32}}`?[lj-Pￄﾓﾤ`4?[ﾲxﾲﾌPￄﾙﾔ2ﾵiot-2/evt/status/fmt/json-`4?[ￒxﾲﾌPￄ{"d":{"Platform":"cooja","Seq #"`4?[xﾲﾌPￄr:21,"Uptime (sec)":645,"Def Rout`4?[xﾲﾌPￄ"ﾐe":"fe80::206:6:6:6","RSSI (dBm)`4?[2xﾲﾌPￄﾹ":-67,"RTT (ms)":499,"Node":1,"S`,?[RxﾲﾌPￄ2im Temp (deg C)":15.51}}`?[jxﾲﾐPￄhￄ`4?[ﾴￊￍPￄￌd2ﾵiot-2/evt/status/fmt/json-`4?[ￔￊￍPￄ ﾳ{"d":{"Platform":"cooja","Seq #"`4?[ￊￍPￄA:21,"Uptime (sec)":647,"Def Rout`4?[ￊￍPￄU`e":"fe80::206:6:6:6","RSSI (dBm)`4?[4ￊￍPￄ!ﾊ":-69,"RTT (ms)":617,"Node":5,"S`,?[TￊￍPￄCim Temp (deg C)":23.71}}`?[lￊPￄﾛﾔ`4?[ﾲﾚￜPￄK2ﾵiot-2/evt/status/fmt/json-`4?[ￒﾚￜPￄﾟ[{"d":{"Platform":"cooja","Seq #"`4?[ﾚￜPￄﾈ:21,"Uptime (sec)":650,"Def Rout`4?[ﾚￜPￄￔe":"fe80::206:6:6:6","RSSI (dBm)`4?[2ﾚￜPￄﾣ8":-77,"RTT (ms)":610,"Node":4,"S`,?[RﾚￜPￄￂﾥim Temp (deg C)":33.64}}`?[jﾚPￄ=`4?[jRG#ﾳPￄNR2ﾵiot-2/evt/status/fmt/json/`4?[ﾊRG#ﾳPￄﾢﾢ{"d":{"Platform":"cooja","Seq #"`4?[ﾪRG#ﾳPￄﾉ6:22,"Uptime (sec)":671,"Def Rout`4?[ￊRG#ﾳPￄￗOe":"fe80::206:6:6:6","RSSI (dBm)`4?[RG#ﾳPￄﾪz":-64,"RTT (ms)":517,"Node":3,"S`,?[
+11:13.485	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 835 ms
+11:14.987	ID:2	[DBG : mqtt-client] Publishing
+11:14.987	ID:2	[DBG : mqtt-client] Publish!
+11:15.595	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 608 ms
+11:15.883	ID:1	[DBG : mqtt-client] Publishing
+11:15.883	ID:1	[DBG : mqtt-client] Publish!
+11:16.240	ID:6	RG#ﾳPￄￋim Temp (deg C)":33.02}}`?["RG#ﾷPￄﾄ`4?[lj-Pￄￃﾶ2ﾵiot-2/evt/status/fmt/json/`4?[ﾌj-Pￄ{"d":{"Platform":"cooja","Seq #"`4?[ﾬj-Pￄﾗ:22,"Uptime (sec)":674,"Def Rout`4?[ￌj-PￄLﾴe":"fe80::206:6:6:6","RSSI (dBm)`4?[j-Pￄ":-85,"RTT (ms)":634,"Node":2,"S`,?[j-PￄANim Temp (deg C)":22.18}}`?[$j1Pￄﾒ`4?[jxﾲﾐPￄﾘￖ2ﾵiot-2/evt/status/fmt/json/`4?[ﾊxﾲﾐPￄ&{"d":{"Platform":"cooja","Seq #"`4?[ﾪxﾲﾐPￄￓﾶ:22,"Uptime (sec)":675,"Def Rout`4?[ￊxﾲﾐPￄ!ￔe":"fe80::206:6:6:6","RSSI (dBm)`4?[xﾲﾐPￄ":-67,"RTT (ms)":596,"Node":1,"S`,?[
+11:16.344	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 461 ms
+11:18.475	ID:5	[DBG : mqtt-client] Publishing
+11:18.475	ID:5	[DBG : mqtt-client] Publish!
+11:19.050	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 575 ms
+11:20.849	ID:4	[DBG : mqtt-client] Publishing
+11:20.849	ID:4	[DBG : mqtt-client] Publish!
+11:21.296	ID:6	xﾲﾐPￄwim Temp (deg C)":15.00}}`?["xﾲﾔPￄh`4?[lￊPￄￋﾦ2ﾵiot-2/evt/status/fmt/json/`4?[ﾌￊPￄ{"d":{"Platform":"cooja","Seq #"`4?[ﾬￊPￄﾅ:22,"Uptime (sec)":677,"Def Rout`4?[ￌￊPￄTﾤe":"fe80::206:6:6:6","RSSI (dBm)`4?[ￊPￄￓ":-69,"RTT (ms)":523,"Node":5,"S`,?[ￊPￄFEim Temp (deg C)":21.51}}`?[$ￊￕPￄﾚ`4?[jﾚPￄJO2ﾵiot-2/evt/status/fmt/json/`4?[ﾊﾚPￄﾞﾟ{"d":{"Platform":"cooja","Seq #"`4?[ﾪﾚPￄﾄ4:22,"Uptime (sec)":680,"Def Rout`4?[ￊﾚPￄￓLe":"fe80::206:6:6:6","RSSI (dBm)`4?[ﾚPￄﾟ|":-77,"RTT (ms)":541,"Node":4,"S`,?[
+11:21.712	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 863 ms
+11:42.650	ID:3	[DBG : mqtt-client] Publishing
+11:42.650	ID:3	[DBG : mqtt-client] Publish!
+11:43.258	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 608 ms
+11:44.987	ID:2	[DBG : mqtt-client] Publishing
+11:44.987	ID:2	[DBG : mqtt-client] Publish!
+11:45.883	ID:1	[DBG : mqtt-client] Publishing
+11:45.883	ID:1	[DBG : mqtt-client] Publish!
+11:45.959	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 972 ms
+11:46.423	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 540 ms
+11:48.475	ID:5	[DBG : mqtt-client] Publishing
+11:48.475	ID:5	[DBG : mqtt-client] Publish!
+11:49.410	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 935 ms
+11:50.849	ID:4	[DBG : mqtt-client] Publishing
+11:50.849	ID:4	[DBG : mqtt-client] Publish!
+11:51.470	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 621 ms
+12:12.650	ID:3	[DBG : mqtt-client] Publishing
+12:12.650	ID:3	[DBG : mqtt-client] Publish!
+12:13.248	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 598 ms
+12:14.987	ID:2	[DBG : mqtt-client] Publishing
+12:14.987	ID:2	[DBG : mqtt-client] Publish!
+12:15.636	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 649 ms
+12:15.883	ID:1	[DBG : mqtt-client] Publishing
+12:15.883	ID:1	[DBG : mqtt-client] Publish!
+12:16.516	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 633 ms
+12:18.475	ID:5	[DBG : mqtt-client] Publishing
+12:18.475	ID:5	[DBG : mqtt-client] Publish!
+12:19.077	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 602 ms
+12:20.849	ID:4	[DBG : mqtt-client] Publishing
+12:20.849	ID:4	[DBG : mqtt-client] Publish!
+12:21.738	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 889 ms
+12:42.650	ID:3	[DBG : mqtt-client] Publishing
+12:42.650	ID:3	[DBG : mqtt-client] Publish!
+12:43.209	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 559 ms
+12:44.987	ID:2	[DBG : mqtt-client] Publishing
+12:44.987	ID:2	[DBG : mqtt-client] Publish!
+12:45.626	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 639 ms
+12:45.883	ID:1	[DBG : mqtt-client] Publishing
+12:45.883	ID:1	[DBG : mqtt-client] Publish!
+12:46.426	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 543 ms
+12:48.475	ID:5	[DBG : mqtt-client] Publishing
+12:48.475	ID:5	[DBG : mqtt-client] Publish!
+12:49.382	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 907 ms
+12:50.849	ID:4	[DBG : mqtt-client] Publishing
+12:50.849	ID:4	[DBG : mqtt-client] Publish!
+12:52.200	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 1351 ms
+13:12.650	ID:3	[DBG : mqtt-client] Publishing
+13:12.650	ID:3	[DBG : mqtt-client] Publish!
+13:13.168	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 518 ms
+13:14.987	ID:2	[DBG : mqtt-client] Publishing
+13:14.987	ID:2	[DBG : mqtt-client] Publish!
+13:15.543	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 556 ms
+13:15.883	ID:1	[DBG : mqtt-client] Publishing
+13:15.883	ID:1	[DBG : mqtt-client] Publish!
+13:16.529	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 646 ms
+13:18.475	ID:5	[DBG : mqtt-client] Publishing
+13:18.475	ID:5	[DBG : mqtt-client] Publish!
+13:19.083	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 608 ms
+13:20.849	ID:4	[DBG : mqtt-client] Publishing
+13:20.849	ID:4	[DBG : mqtt-client] Publish!
+13:21.420	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 571 ms
+13:42.650	ID:3	[DBG : mqtt-client] Publishing
+13:42.650	ID:3	[DBG : mqtt-client] Publish!
+13:43.525	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 875 ms
+13:44.987	ID:2	[DBG : mqtt-client] Publishing
+13:44.987	ID:2	[DBG : mqtt-client] Publish!
+13:45.544	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 557 ms
+13:45.883	ID:1	[DBG : mqtt-client] Publishing
+13:45.883	ID:1	[DBG : mqtt-client] Publish!
+13:46.471	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 588 ms
+13:48.475	ID:5	[DBG : mqtt-client] Publishing
+13:48.475	ID:5	[DBG : mqtt-client] Publish!
+13:49.150	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 675 ms
+13:50.849	ID:4	[DBG : mqtt-client] Publishing
+13:50.849	ID:4	[DBG : mqtt-client] Publish!
+13:51.383	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 534 ms
+14:12.650	ID:3	[DBG : mqtt-client] Publishing
+14:12.650	ID:3	[DBG : mqtt-client] Publish!
+14:13.222	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 572 ms
+14:14.987	ID:2	[DBG : mqtt-client] Publishing
+14:14.987	ID:2	[DBG : mqtt-client] Publish!
+14:15.228	ID:6	# [1024 bytes, no line ending]: ﾚPￄￃim Temp (deg C)"...
+14:15.883	ID:1	[DBG : mqtt-client] Publishing
+14:15.883	ID:1	[DBG : mqtt-client] Publish!
+14:15.931	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 944 ms
+14:16.510	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 627 ms
+14:18.475	ID:5	[DBG : mqtt-client] Publishing
+14:18.475	ID:5	[DBG : mqtt-client] Publish!
+14:19.309	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 834 ms
+14:20.849	ID:4	[DBG : mqtt-client] Publishing
+14:20.849	ID:4	[DBG : mqtt-client] Publish!
+14:21.449	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 600 ms
+14:42.650	ID:3	[DBG : mqtt-client] Publishing
+14:42.650	ID:3	[DBG : mqtt-client] Publish!
+14:43.321	ID:3	[DBG : mqtt-client] Publishing complete. RTT = 671 ms
+14:44.987	ID:2	[DBG : mqtt-client] Publishing
+14:44.987	ID:2	[DBG : mqtt-client] Publish!
+14:45.883	ID:1	[DBG : mqtt-client] Publishing
+14:45.883	ID:1	[DBG : mqtt-client] Publish!
+14:46.426	ID:1	[DBG : mqtt-client] Publishing complete. RTT = 543 ms
+14:47.590	ID:2	[DBG : mqtt-client] Publishing complete. RTT = 2603 ms
+14:48.475	ID:5	[DBG : mqtt-client] Publishing
+14:48.475	ID:5	[DBG : mqtt-client] Publish!
+14:49.027	ID:5	[DBG : mqtt-client] Publishing complete. RTT = 552 ms
+14:50.849	ID:4	[DBG : mqtt-client] Publishing
+14:50.849	ID:4	[DBG : mqtt-client] Publish!
+14:51.378	ID:4	[DBG : mqtt-client] Publishing complete. RTT = 529 ms

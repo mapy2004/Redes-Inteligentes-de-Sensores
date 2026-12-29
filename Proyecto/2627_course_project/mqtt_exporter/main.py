@@ -53,6 +53,7 @@ LOG = logging.getLogger("mqtt-exporter")
 # ---------------------------------------------------------------------------
 prom_msg_counter = Counter("number_msgs", "Number of received messages")
 prom_temp_gauge = Gauge("temp", "Temperature [Celsius Degrees]")
+prom_temp_sim_gauge = Gauge("temp_sim", "Simulated Temperature [Celsius Degrees]", ["node"])
 prom_rssi_gauge = Gauge("rssi_dbm", "RSSI of the default route [dBm]")
 prom_uptime_gauge = Gauge("node_uptime_seconds", "Node uptime [s]")
 prom_seq_gauge = Gauge("node_seq_number", "Last MQTT sequence number")
@@ -119,10 +120,18 @@ def on_message(client, userdata, msg):
 
     if TEMP_KEY in fields:
         set_if_present(prom_temp_gauge, fields, TEMP_KEY)
+    elif "Sim Temp (deg C)" in fields:
+        node_id = fields.get("Node")
+        if node_id is not None:
+            try:
+                prom_temp_sim_gauge.labels(node=str(node_id)).set(float(fields["Sim Temp (deg C)"]))
+            except (TypeError, ValueError):
+                LOG.warning("Valor no numerico en Sim Temp o Node: %r", fields)
+        else:
+            LOG.warning("Mensaje simulado sin campo 'Node': %r", fields)
     else:
-        LOG.warning("El mensaje no trae '%s' (claves: %s)",
-                    TEMP_KEY, list(fields.keys()))
-
+        LOG.warning("El mensaje no trae temperatura (claves: %s)", list(fields.keys()))
+        
     set_if_present(prom_rssi_gauge, fields, "RSSI (dBm)")
     set_if_present(prom_uptime_gauge, fields, "Uptime (sec)")
     set_if_present(prom_seq_gauge, fields, "Seq #")
