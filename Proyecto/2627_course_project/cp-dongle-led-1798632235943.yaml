@@ -1,0 +1,17 @@
+apiVersion: 1
+contactPoints:
+    - orgId: 1
+      name: dongle-led
+      receivers:
+        - uid: eg8qh36jehxxdc
+          type: mqtt
+          settings:
+            brokerUrl: tcp://mosquitto:1883
+            clientId: grafana-alertas
+            message: |
+                {{- if eq .Status "firing" -}}1{{- else -}}0{{- end -}}
+            messageFormat: text
+            qos: "1"
+            retain: true
+            topic: iot-2/cmd/leds/fmt/json
+          disableResolveMessage: false
